@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Уголок">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#f6f3ff">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="manifest" href="manifest.webmanifest">
+<title>Уголок — книги и раскраски</title>
+<style>
+:root{--bg:#f8f6fd;--card:#fff;--soft:#f1eefb;--text:#2e2a45;--muted:#8e89a8;--accent:#8f78e6;--accent2:#ede8fc;--ink:#6a52cf;--border:#ece8f6;--ok:#4cae8c;--danger:#e0687d;--shadow:0 6px 28px rgba(110,90,190,.09)}
+[data-theme=mint]{--bg:#f4faf7;--soft:#e9f5ef;--text:#27403a;--muted:#86a198;--accent:#52b394;--accent2:#e0f3ea;--ink:#2d8a6c;--border:#e4f0ea}
+[data-theme=peach]{--bg:#fff8f4;--soft:#fdeee6;--text:#46302a;--muted:#b0948a;--accent:#f09572;--accent2:#ffeadf;--ink:#cc6a45;--border:#f9e9e0}
+[data-theme=sky]{--bg:#f5f9ff;--soft:#e9f1fc;--text:#273a55;--muted:#8499b5;--accent:#6aa5e6;--accent2:#e3eefb;--ink:#3d7bc4;--border:#e5eef9}
+[data-theme=rose]{--bg:#fff6f9;--soft:#fdebf1;--text:#4c2c3b;--muted:#b38c9d;--accent:#e57fa0;--accent2:#fde4ec;--ink:#c04b75;--border:#fae6ed}
+[data-theme=night]{--bg:#171420;--card:#211e2d;--soft:#2a2639;--text:#eeeaff;--muted:#9a93b6;--accent:#a99af0;--accent2:#322c4a;--ink:#cbc0ff;--border:#2d2940;--shadow:none}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;overscroll-behavior:none}
+body{font:16px/1.45 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,system-ui,sans-serif;background:var(--bg);color:var(--text);-webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased}
+body.noscroll{overflow:hidden}
+#app{display:flex;flex-direction:column;height:100vh;height:100dvh;max-width:760px;margin:0 auto}
+main{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:calc(20px + env(safe-area-inset-top)) 20px 28px}
+.tbar+main{padding-top:18px}
+h1{font-size:28px;font-weight:700;letter-spacing:-.02em;margin:2px 0 18px;display:flex;align-items:center;gap:8px;justify-content:space-between}
+h1 .btns{display:flex;gap:8px}
+h2{font-size:19px;font-weight:650;margin:0;flex:1}
+h3{font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin:22px 0 10px}
+.muted{color:var(--muted);font-size:14px}
+nav{display:flex;background:var(--card);background:color-mix(in srgb,var(--card) 88%,transparent);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);padding:8px 6px calc(8px + env(safe-area-inset-bottom));box-shadow:0 -6px 24px rgba(110,90,190,.06)}
+nav button{flex:1;background:none;border:0;color:var(--muted);font:inherit;font-size:10.5px;display:flex;flex-direction:column;align-items:center;gap:3px;padding:4px 0;min-height:46px}
+nav button svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+nav button.on{color:var(--accent);font-weight:600}
+.card{background:var(--card);border-radius:24px;padding:16px;margin-bottom:14px;box-shadow:var(--shadow)}
+.btn{background:var(--accent);color:#fff;border:0;border-radius:16px;padding:12px 18px;font:inherit;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:46px;text-align:center}
+.btn.ghost{background:var(--accent2);color:var(--ink)}
+a.btn{text-decoration:none}
+.btn.danger{background:transparent;color:var(--danger);box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--danger) 40%,transparent)}
+.btn.wide{width:100%}
+.btn.sm{padding:6px 14px;min-height:36px;font-size:14px;border-radius:12px}
+.btn:disabled{opacity:.45}
+.ic{background:var(--card);border:0;box-shadow:var(--shadow);color:var(--text);border-radius:16px;width:44px;height:44px;font-size:18px;cursor:pointer;flex:none}
+input,select,textarea{width:100%;padding:12px 14px;border:0;border-radius:16px;background:var(--soft);color:var(--text);font:inherit;font-size:16px;-webkit-appearance:none;appearance:none;min-height:46px;outline:none}
+input:focus,select:focus,textarea:focus{box-shadow:0 0 0 2px color-mix(in srgb,var(--accent) 45%,transparent)}
+input::placeholder,textarea::placeholder{color:var(--muted);opacity:.8}
+input[type=checkbox]{width:auto;min-height:0;-webkit-appearance:auto;appearance:auto}
+input[type=color]{padding:3px;height:46px;width:64px}
+select{background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 15px) 50%;background-size:5px 5px;background-repeat:no-repeat;padding-right:34px}
+label{display:block;font-size:13px;color:var(--muted);margin:0 0 12px}
+label>input,label>select,label>textarea{margin-top:6px}
+label.btn,label.chip{margin:0;color:inherit;font-size:inherit}
+label.btn.ghost{color:var(--ink)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.row{display:flex;gap:8px;align-items:center}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{white-space:nowrap;padding:8px 14px;border-radius:999px;border:0;background:var(--soft);font-size:14px;color:var(--text);cursor:pointer;flex:none;display:inline-flex;align-items:center;gap:4px;font-family:inherit}
+.chip.on,.chip:has(input:checked){background:var(--accent);color:#fff}
+.chip input{display:none}
+.seg{display:flex;background:var(--soft);border-radius:16px;padding:4px;margin-bottom:14px}
+.seg button{flex:1;border:0;background:none;padding:9px 6px;border-radius:12px;font:inherit;font-size:14px;color:var(--muted);min-height:40px}
+.seg button.on{background:var(--card);color:var(--text);font-weight:600;box-shadow:0 2px 10px rgba(110,90,190,.1)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:16px 14px}
+.bk{cursor:pointer}
+.cov{position:relative;aspect-ratio:3/4;border-radius:18px;overflow:hidden;background:var(--soft);box-shadow:var(--shadow)}
+.cov img{width:100%;height:100%;object-fit:cover;display:block}
+.ph{width:100%;height:100%;display:flex;align-items:center;justify-content:center;padding:10px;text-align:center;font-weight:600;color:#fff;font-size:14px;word-break:break-word}
+.badge{position:absolute;left:8px;top:8px;background:rgba(255,255,255,.85);color:var(--ink);font-size:11px;font-weight:600;padding:3px 9px;border-radius:99px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.badge.st-done{background:var(--ok);color:#fff}
+.bk .t{font-weight:600;font-size:14px;margin-top:8px;line-height:1.25}
+.bk .a{font-size:12px;color:var(--muted)}
+.bar{height:6px;background:var(--accent2);border-radius:99px;overflow:hidden;margin:8px 0}
+.bar i{display:block;height:100%;background:var(--accent);border-radius:99px}
+.empty{text-align:center;padding:48px 16px;color:var(--muted)}
+.empty .big{font-size:44px;opacity:.8}
+.layer{position:fixed;inset:0;background:rgba(40,30,70,.35);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);display:flex;align-items:flex-end;justify-content:center;z-index:10}
+.sheet{background:var(--bg);width:100%;max-width:760px;height:90vh;height:calc(100dvh - env(safe-area-inset-top) - 10px);border-radius:30px 30px 0 0;display:flex;flex-direction:column;overflow:hidden}
+.sheet-body{overflow-y:auto;-webkit-overflow-scrolling:touch;flex:1;padding:0 20px calc(40px + env(safe-area-inset-bottom))}
+.sh{position:sticky;top:0;background:var(--bg);display:flex;align-items:center;gap:10px;padding:16px 0 12px;z-index:2}
+.top{display:flex;gap:16px}
+.top .cov{width:96px;flex:none}
+.stars{display:flex;gap:0}
+.star{background:none;border:0;font-size:26px;color:var(--accent2);padding:0 2px;min-height:36px}
+.star.on{color:#f3b74a}
+.tabs{display:flex;gap:4px;margin:8px 0 14px}
+.tabs button{background:none;border:0;padding:9px 14px;font:inherit;color:var(--muted);min-height:42px;border-radius:99px}
+.tabs button.on{color:var(--ink);background:var(--accent2);font-weight:600}
+.srow{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:12px 0;border-bottom:1px solid var(--border);font-size:15px}
+.srow:last-child{border:0}
+.x{background:none;border:0;color:var(--muted);font-size:17px;padding:6px 10px;min-height:36px}
+.quote{border-left:3px solid var(--accent);padding:4px 0 4px 14px;margin:16px 0}
+.quote q{font-style:italic;display:block;white-space:pre-wrap;quotes:none}
+.quote img{max-width:100%;border-radius:16px;margin-bottom:8px}
+.wk{position:relative;aspect-ratio:1;border-radius:18px;overflow:hidden;background:var(--soft);cursor:pointer}
+.wk img{width:100%;height:100%;object-fit:cover}
+.wk b{position:absolute;left:8px;bottom:8px;background:rgba(255,255,255,.85);color:var(--ink);font-size:12px;padding:2px 9px;border-radius:99px}
+.pf{display:flex;gap:12px;align-items:center;margin-bottom:14px;flex-wrap:wrap}
+.pf-prev{width:84px;height:84px;border-radius:18px;background:var(--soft);display:flex;align-items:center;justify-content:center;overflow:hidden;color:var(--muted);font-size:12px;flex:none}
+.pf-prev img{width:100%;height:100%;object-fit:cover}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:14px}
+.tile{background:var(--card);border-radius:22px;padding:14px 16px;box-shadow:var(--shadow)}
+.tile b{display:block;font-size:24px;font-weight:650;letter-spacing:-.01em}
+.tile span{font-size:12px;color:var(--muted)}
+.chart{width:100%;height:auto}
+.mk{background:var(--card);border:0;box-shadow:var(--shadow);border-radius:18px;padding:10px 4px;display:flex;flex-direction:column;align-items:center;gap:3px;position:relative;font:inherit;color:var(--text);min-height:92px}
+.mk.own{box-shadow:0 0 0 2px var(--accent) inset}
+.mk b{font-size:13px}.mk small{font-size:10px;color:var(--muted);max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mk i{position:absolute;right:7px;top:4px;font-style:normal;color:var(--accent);font-size:12px}
+.sw{width:40px;height:40px;border-radius:50%;border:2px solid var(--card);box-shadow:0 0 0 1px rgba(0,0,0,.06);display:inline-block;flex:none}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));gap:10px}
+.bh{display:flex;align-items:center;justify-content:space-between;margin:20px 0 10px}
+.cv-wrap{margin:12px 0}.cv-wrap canvas{max-width:100%;border-radius:18px;touch-action:manipulation;display:block}
+.mrow{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--border);flex-wrap:wrap}
+.mrow:last-child{border:0}
+.mc{display:flex;align-items:center;gap:6px;background:var(--soft);border-radius:14px;padding:4px 12px 4px 4px;font-size:13px}
+.mc .sw{width:26px;height:26px}
+.q-ok{color:var(--ok)}.q-mid{color:#d79a3e}.q-bad{color:var(--danger)}
+.tbar{display:flex;justify-content:space-between;align-items:center;gap:8px;background:var(--accent);color:#fff;padding:calc(8px + env(safe-area-inset-top)) 16px 8px;font-size:14px}
+.tbar .btn{background:#fff;color:var(--accent)}
+.tbar span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.timer{text-align:center;font-size:44px;font-weight:300;letter-spacing:-.02em;font-variant-numeric:tabular-nums;margin:6px 0 12px}
+.themes{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.th{border:0;background:var(--card);box-shadow:var(--shadow);color:var(--text);border-radius:20px;padding:12px;font:inherit;font-size:13px;display:flex;flex-direction:column;align-items:center;gap:8px;min-height:74px}
+.th.on{box-shadow:0 0 0 2px var(--accent) inset}
+.th i{width:30px;height:30px;border-radius:50%;display:block}
+#toast{position:fixed;left:50%;bottom:calc(92px + env(safe-area-inset-bottom));transform:translateX(-50%);background:rgba(46,42,69,.92);color:#fff;padding:11px 18px;border-radius:16px;font-size:14px;z-index:50;max-width:90%;text-align:center;display:none}
+#lock{position:fixed;inset:0;background:var(--bg);z-index:100;display:flex;align-items:center;justify-content:center}
+.lockbox{text-align:center;width:260px;display:flex;flex-direction:column;gap:12px}
+.lockbox input{text-align:center;font-size:24px;letter-spacing:6px}
+.brow{display:grid;grid-template-columns:auto 1fr;gap:8px 10px;align-items:center;padding:12px 0;border-bottom:1px solid var(--border)}
+.brow .bt,.brow .ba,.brow .dnl{grid-column:2}
+.pkrow{display:flex;align-items:center;gap:12px;margin-top:8px}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div id="modal"></div>
+<div id="toast"></div>
+<script>
+'use strict';
+/* ================= утилиты ================= */
+const $=s=>document.querySelector(s);
+const uid=()=>Math.random().toString(36).slice(2,9)+Date.now().toString(36).slice(-4);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad=n=>String(n).padStart(2,'0');
+const fmtDate=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const today=()=>fmtDate(new Date());
+const parseDate=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const fmtRu=s=>s?parseDate(s).toLocaleDateString('ru-RU',{day:'numeric',month:'short',year:'numeric'}):'';
+const diffDays=(a,b)=>Math.round((parseDate(b)-parseDate(a))/864e5);
+const fmtMin=m=>{m=Math.round(m||0);const h=Math.floor(m/60),mm=m%60;return h?`${h} ч ${mm} мин`:`${mm} мин`};
+const num=n=>(Math.round(n*10)/10).toLocaleString('ru-RU');
+const sum=(a,f)=>a.reduce((s,x)=>s+(+f(x)||0),0);
+const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+const money=n=>Math.round(n).toLocaleString('ru-RU')+' '+(S.settings.cur||'₽');
+const clock=ms=>{const s=Math.floor(ms/1000),h=Math.floor(s/3600),m=Math.floor(s%3600/60);return (h?h+':'+pad(m):pad(m))+':'+pad(s%60)};
+const hue=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))%360;return h};
+function cyrb(s){let h1=0xdeadbeef,h2=0x41c6ce57;for(let i=0;i<s.length;i++){const c=s.charCodeAt(i);h1=Math.imul(h1^c,2654435761);h2=Math.imul(h2^c,1597334677)}h1=Math.imul(h1^h1>>>16,2246822507)^Math.imul(h2^h2>>>13,3266489909);h2=Math.imul(h2^h2>>>16,2246822507)^Math.imul(h1^h1>>>13,3266489909);return (4294967296*(2097151&h2)+(h1>>>0)).toString(36)}
+let toastT;function toast(t,ms=2200){const e=$('#toast');e.textContent=t;e.style.display='block';clearTimeout(toastT);toastT=setTimeout(()=>e.style.display='none',ms)}
+
+/* ================= хранилище (IndexedDB) ================= */
+let idb=null;const mem={kv:new Map(),img:new Map()};
+function openDB(){return new Promise((res,rej)=>{const r=indexedDB.open('ugolok',1);r.onupgradeneeded=()=>{const d=r.result;d.createObjectStore('kv');d.createObjectStore('img')};r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)})}
+const req=(s,mode,fn)=>new Promise((res,rej)=>{const t=idb.transaction(s,mode);const q=fn(t.objectStore(s));t.oncomplete=()=>res(q&&q.result);t.onerror=()=>rej(t.error);t.onabort=()=>rej(t.error)});
+const store={
+ get:(s,k)=>idb?req(s,'readonly',x=>x.get(k)):Promise.resolve(mem[s].get(k)),
+ put:(s,k,v)=>idb?req(s,'readwrite',x=>x.put(v,k)):(mem[s].set(k,v),Promise.resolve()),
+ del:(s,k)=>idb?req(s,'readwrite',x=>x.delete(k)):(mem[s].delete(k),Promise.resolve()),
+ keys:s=>idb?req(s,'readonly',x=>x.getAllKeys()):Promise.resolve([...mem[s].keys()]),
+ clear:s=>idb?req(s,'readwrite',x=>x.clear()):(mem[s].clear(),Promise.resolve())
+};
+const DEF=()=>({items:[],markers:[],collections:[],settings:{theme:'lavender',pin:null,cur:'₽',lastBackup:null},timer:null});
+let S=DEF();
+let saveT;function save(){clearTimeout(saveT);saveT=setTimeout(()=>store.put('kv','state',JSON.parse(JSON.stringify(S))).catch(()=>toast('Не удалось сохранить данные')),150)}
+function commit(){save();render();refreshLayers()}
+
+/* ================= фото ================= */
+const urlCache=new Map();
+async function imgURL(id){if(!id)return '';if(urlCache.has(id))return urlCache.get(id);const b=await store.get('img',id);if(!b)return '';const u=URL.createObjectURL(b);urlCache.set(id,u);return u}
+function hydrate(root){(root||document).querySelectorAll('img[data-img]').forEach(async im=>{const id=im.dataset.img;if(!id||im.dataset.done===id)return;im.dataset.done=id;const u=await imgURL(id);if(u)im.src=u});(root||document).querySelectorAll('a[data-pdfid]').forEach(async a=>{const id=a.dataset.pdfid;if(a.dataset.done===id)return;a.dataset.done=id;const u=await imgURL(id);if(u)a.href=u})}
+const loadImg=src=>new Promise((res,rej)=>{const i=new Image();i.onload=()=>res(i);i.onerror=rej;i.src=src});
+async function resizeBlob(file,max=1600,q=.82){const u=URL.createObjectURL(file);try{const im=await loadImg(u);const k=Math.min(1,max/Math.max(im.naturalWidth,im.naturalHeight));const c=document.createElement('canvas');c.width=Math.round(im.naturalWidth*k);c.height=Math.round(im.naturalHeight*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);return await new Promise(r=>c.toBlob(r,'image/jpeg',q))}finally{URL.revokeObjectURL(u)}}
+async function saveImage(file,max){const b=await resizeBlob(file,max);const id=uid();await store.put('img',id,b);return id}
+async function dropImg(id){if(!id)return;urlCache.delete(id);try{await store.del('img',id)}catch(e){}}
+async function drawBlob(blob,cv,max=900){const u=URL.createObjectURL(blob);try{const im=await loadImg(u);const k=Math.min(1,max/Math.max(im.naturalWidth,im.naturalHeight));cv.width=Math.round(im.naturalWidth*k);cv.height=Math.round(im.naturalHeight*k);cv.getContext('2d',{willReadFrequently:true}).drawImage(im,0,0,cv.width,cv.height)}finally{URL.revokeObjectURL(u)}}
+const blobToData=b=>new Promise(r=>{const f=new FileReader();f.onload=()=>r(f.result);f.readAsDataURL(b)});
+const photoField=(name,val,label,max)=>`<div class="pf" data-pf><input type="hidden" name="${name}" value="${esc(val||'')}"><div class="pf-prev">${val?`<img data-img="${val}" alt="">`:'Нет фото'}</div><label class="btn ghost">📷 ${label||'Фото'}<input type="file" accept="image/*" hidden data-photo data-max="${max||1600}"></label>${val?'<button type="button" class="btn ghost" data-act="rmPhoto">Убрать</button>':''}</div>`;
+
+/* ================= OCR (по желанию, нужен интернет) ================= */
+let tessP;
+const loadTess=()=>tessP||(tessP=new Promise((res,rej)=>{const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js';s.onload=()=>res(window.Tesseract);s.onerror=()=>{tessP=null;rej(new Error('offline'))};document.head.appendChild(s)}));
+async function runOcr(blob,ta){toast('Распознаю текст… (в первый раз дольше)',90000);try{const T=await loadTess();const r=await T.recognize(blob,'rus+eng');const t=(r.data.text||'').trim();ta.value=(ta.value?ta.value+'\n':'')+t;toast(t?'Готово — проверьте текст':'Текст не найден')}catch(e){toast('Не получилось. Для распознавания нужен интернет — можно ввести вручную.',4500)}}
+
+/* ================= цвет ================= */
+const hex2rgb=h=>{h=h.replace('#','');if(h.length===3)h=[...h].map(c=>c+c).join('');return [0,2,4].map(i=>parseInt(h.substr(i,2),16))};
+const rgb2hex=q=>'#'+q.map(v=>Math.max(0,Math.min(255,Math.round(v))).toString(16).padStart(2,'0')).join('');
+const labCache=new Map();
+function lab(hex){let r=labCache.get(hex);if(r)return r;const [R0,G0,B0]=hex2rgb(hex);const f=v=>{v/=255;return v<=.04045?v/12.92:Math.pow((v+.055)/1.055,2.4)};const R=f(R0),G=f(G0),B=f(B0);let X=(R*.4124+G*.3576+B*.1805)/.95047,Y=R*.2126+G*.7152+B*.0722,Z=(R*.0193+G*.1192+B*.9505)/1.08883;const g=t=>t>.008856?Math.cbrt(t):7.787*t+16/116;X=g(X);Y=g(Y);Z=g(Z);r=[116*Y-16,500*(X-Y),200*(Y-Z)];labCache.set(hex,r);return r}
+const dE=(a,b)=>{const x=lab(a),y=lab(b);return Math.hypot(x[0]-y[0],x[1]-y[1],x[2]-y[2])};
+const qual=d=>d<6?['почти точно','q-ok']:d<12?['очень близко','q-ok']:d<20?['близко','q-mid']:['приблизительно','q-bad'];
+function pixelHex(cv,x,y,r=3){const c=cv.getContext('2d');const x0=Math.max(0,Math.floor(x-r)),y0=Math.max(0,Math.floor(y-r));const w=Math.max(1,Math.min(cv.width-x0,2*r+1)),h=Math.max(1,Math.min(cv.height-y0,2*r+1));const d=c.getImageData(x0,y0,w,h).data;let R=0,G=0,B=0;const n=w*h;for(let i=0;i<d.length;i+=4){R+=d[i];G+=d[i+1];B+=d[i+2]}return rgb2hex([R/n,G/n,B/n])}
+function extractPalette(cv,k=10){const w=80,h=Math.max(1,Math.round(80*cv.height/cv.width));const t=document.createElement('canvas');t.width=w;t.height=h;const x=t.getContext('2d');x.drawImage(cv,0,0,w,h);const d=x.getImageData(0,0,w,h).data;const px=[];for(let i=0;i<d.length;i+=4)px.push([d[i],d[i+1],d[i+2]]);const sorted=[...px].sort((a,b)=>(a[0]+a[1]+a[2])-(b[0]+b[1]+b[2]));let c=Array.from({length:k},(_,i)=>sorted[Math.floor((i+.5)*sorted.length/k)].slice());const asg=new Array(px.length).fill(0);for(let it=0;it<10;it++){px.forEach((p,i)=>{let b=0,bd=1e9;c.forEach((q,j)=>{const dd=(p[0]-q[0])**2+(p[1]-q[1])**2+(p[2]-q[2])**2;if(dd<bd){bd=dd;b=j}});asg[i]=b});const sm=c.map(()=>[0,0,0,0]);px.forEach((p,i)=>{const s=sm[asg[i]];s[0]+=p[0];s[1]+=p[1];s[2]+=p[2];s[3]++});c=c.map((q,j)=>sm[j][3]?[sm[j][0]/sm[j][3],sm[j][1]/sm[j][3],sm[j][2]/sm[j][3]]:q)}const cnt=new Array(k).fill(0);asg.forEach(a=>cnt[a]++);return c.map((q,j)=>({hex:rgb2hex(q),n:cnt[j]})).filter(o=>o.n/px.length>.01).sort((a,b)=>b.n-a.n).map(o=>o.hex)}
+
+/* ================= модель ================= */
+const KL={
+ book:{icon:'📚',title:'Мои книги',add:'Новая книга',author:'Автор',want:'В планах',doing:'Читаю',done:'Прочитано',empty:'Пока нет книг',works:'Цитаты'},
+ color:{icon:'🎨',title:'Мои раскраски',add:'Новая раскраска',author:'Серия / издательство',want:'В планах',doing:'Раскрашиваю',done:'Раскрашено',empty:'Пока нет раскрасок',works:'Работы'}
+};
+const ST=[['all','Все'],['want','В планах'],['doing','В процессе'],['done','Готово']];
+const getItem=id=>S.items.find(i=>i.id===id);
+const pct=it=>it.total?Math.min(100,Math.round((it.progress||0)/it.total*100)):(it.status==='done'?100:0);
+function addSession(it,{date,minutes=0,pages=0,pageId=null}){const s={id:uid(),date,minutes:+minutes||0,pages:+pages||0,pageId};it.sessions.push(s);it.progress=(it.progress||0)+s.pages;if(it.total)it.progress=Math.min(it.total,it.progress);if(!it.start)it.start=date;if(it.status==='want')it.status='doing';if(it.total&&it.progress>=it.total&&it.status!=='done'){it.status='done';it.end=date}return s}
+function removeSession(it,sid){const i=it.sessions.findIndex(s=>s.id===sid);if(i<0)return;it.progress=Math.max(0,(it.progress||0)-it.sessions[i].pages);it.sessions.splice(i,1)}
+function allEvents(kind){const ev=[];S.items.forEach(it=>{if(kind!=='all'&&it.kind!==kind)return;if(it.sessions.length)it.sessions.forEach(s=>ev.push({date:s.date,pages:s.pages,minutes:s.minutes,it}));else if(it.status==='done'&&it.end)ev.push({date:it.end,pages:it.total||0,minutes:0,it,syn:true})});return ev}
+
+/* ================= слои (окна) ================= */
+const layers=[];
+const head=(t,r='')=>`<div class="sh"><button class="ic" data-act="close" aria-label="Закрыть">✕</button><h2>${t}</h2>${r}</div>`;
+function openLayer(render,opts={}){const el=document.createElement('div');el.className='layer';el.innerHTML='<div class="sheet"><div class="sheet-body"></div></div>';$('#modal').appendChild(el);const L=Object.assign({el,render,live:!!opts.live},opts.props||{});layers.push(L);paintLayer(L);document.body.classList.add('noscroll');return L}
+function paintLayer(L){const b=L.el.querySelector('.sheet-body');const sc=b.scrollTop;b.innerHTML=L.render(L);b.scrollTop=sc;hydrate(b)}
+function closeLayer(L){L=L||layers[layers.length-1];if(!L)return;L.el.remove();const i=layers.indexOf(L);if(i>=0)layers.splice(i,1);if(!layers.length)document.body.classList.remove('noscroll')}
+function refreshLayers(){layers.slice().forEach(L=>L.live&&paintLayer(L))}
+
+/* ================= интерфейс ================= */
+const ui={tab:'books',fs:'all',col:'',q:'',dtab:'progress',stats:{kind:'all',period:'month',ref:new Date(),metric:'pages'},mm:'list',mo:'all',mb:'',mq:'',match:{blob:null,src:'own',brand:'',picked:[],palette:null}};
+const curKind=()=>ui.tab==='colors'?'color':'book';
+const THEMES={lavender:['Лаванда','#8466e8'],mint:['Мята','#2fa57f'],peach:['Персик','#f07a4e'],sky:['Небо','#3b8de0'],rose:['Роза','#e0517f'],night:['Ночь','#a78bfa']};
+
+function coverHTML(it){return it.cover?`<img data-img="${it.cover}" alt="">`:`<div class="ph" style="background:linear-gradient(135deg,hsl(${hue(it.title)} 70% 76%),hsl(${(hue(it.title)+40)%360} 70% 64%))"><span>${esc(it.title.slice(0,40))}</span></div>`}
+function nav(){const IC={books:'<path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5z"/><path d="M5 19.5A1.5 1.5 0 0 0 6.5 21H19v-3"/>',colors:'<path d="M12 3a9 9 0 1 0 0 18c1.3 0 2-.9 2-1.8 0-1.2-1-1.5-1-2.6 0-.9.7-1.6 1.6-1.6H17a4 4 0 0 0 4-4C21 6.6 17 3 12 3z"/><circle cx="7.5" cy="11" r=".8"/><circle cx="10" cy="7" r=".8"/><circle cx="15" cy="7.5" r=".8"/>',markers:'<path d="M4 20l1-4 11-11 3 3L8 19z"/><path d="M14 7l3 3"/>',stats:'<path d="M5 20V11M12 20V4M19 20v-6"/>',settings:'<path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/>'};const t=[['books','Книги'],['colors','Раскраски'],['markers','Маркеры'],['stats','Статистика'],['settings','Ещё']];return `<nav>${t.map(([k,l])=>`<button class="${ui.tab===k?'on':''}" data-act="tab" data-v="${k}"><svg viewBox="0 0 24 24">${IC[k]}</svg>${l}</button>`).join('')}</nav>`}
+function timerBar(){if(!S.timer)return '';const it=getItem(S.timer.id);if(!it){S.timer=null;return ''}return `<div class="tbar"><span data-act="openItem" data-id="${it.id}">⏱ <b data-timer>${clock(Date.now()-S.timer.start)}</b> · ${esc(it.title)}</span><button class="btn sm" data-act="timerStop" data-id="${it.id}">Стоп</button></div>`}
+function render(){const m=$('#main');const sc=m?m.scrollTop:0;document.documentElement.dataset.theme=S.settings.theme;const v=ui.tab==='books'||ui.tab==='colors'?libView():ui.tab==='markers'?markersView():ui.tab==='stats'?statsView():settingsView();$('#app').innerHTML=`${timerBar()}<main id="main">${v}</main>${nav()}`;$('#main').scrollTop=sc;hydrate($('#app'));if(ui.tab==='markers'&&ui.mm==='match')initMatch()}
+
+/* ---------- библиотека ---------- */
+function filteredItems(){const k=curKind();let a=S.items.filter(i=>i.kind===k);if(ui.fs!=='all')a=a.filter(i=>i.status===ui.fs);if(ui.col)a=a.filter(i=>i.cols.includes(ui.col));if(ui.q){const q=ui.q.toLowerCase();a=a.filter(i=>(i.title+' '+i.author).toLowerCase().includes(q))}return a.sort((x,y)=>(y.added+y.id).localeCompare(x.added+x.id))}
+function gridHTML(){const a=filteredItems();const K=KL[curKind()];if(!a.length)return `<div class="empty"><div class="big">${K.icon}</div><p>${ui.q||ui.col||ui.fs!=='all'?'Ничего не найдено':K.empty}</p></div>`;return `<div class="grid">${a.map(it=>`<div class="bk" data-act="openItem" data-id="${it.id}"><div class="cov">${coverHTML(it)}<span class="badge st-${it.status}">${K[it.status]}</span></div><div class="t">${esc(it.title)}</div><div class="a">${esc(it.author)}</div>${it.total&&it.status!=='want'?`<div class="bar"><i style="width:${pct(it)}%"></i></div>`:''}</div>`).join('')}</div>`}
+function libView(){const k=curKind(),K=KL[k];const all=S.items.filter(i=>i.kind===k);const cnt=s=>s==='all'?all.length:all.filter(i=>i.status===s).length;
+ return `<h1>${K.title}<span class="btns">${k==='color'?'<button class="ic" data-act="pdfList" title="Все PDF">📄</button>':''}<button class="ic" data-act="bulk" title="Добавить списком">📋</button><button class="ic" data-act="newItem" style="background:var(--accent);color:#fff;box-shadow:none">＋</button></span></h1>
+ <input id="q" data-bind="q" type="search" placeholder="Поиск" value="${esc(ui.q)}" style="margin-bottom:10px">
+ <div class="chips">${ST.map(([s,l])=>`<button class="chip ${ui.fs===s?'on':''}" data-act="fs" data-v="${s}">${l} ${cnt(s)}</button>`).join('')}</div>
+ <div class="chips"><button class="chip ${!ui.col?'on':''}" data-act="colF" data-v="">Все коллекции</button>${S.collections.map(c=>`<button class="chip ${ui.col===c.id?'on':''}" data-act="colF" data-v="${c.id}">${esc(c.name)}</button>`).join('')}<button class="chip" data-act="manageCols">＋ / ✎ коллекции</button></div>
+ <div id="grid">${gridHTML()}</div>`}
+
+/* ---------- карточка записи ---------- */
+function detailHTML(L){const it=getItem(L.id);if(!it)return head('')+'<p class="muted">Запись удалена</p>';const K=KL[it.kind];
+ const cols=it.cols.map(id=>S.collections.find(c=>c.id===id)).filter(Boolean);
+ const mins=sum(it.sessions,s=>s.minutes);
+ let done='';if(it.status==='done'){const d=it.start&&it.end?diffDays(it.start,it.end)+1:0;done=`<div class="card"><b>🎉 ${K.done}</b><div class="muted" style="margin-top:6px">${d?`За ${d} дн. (${fmtRu(it.start)} → ${fmtRu(it.end)})<br>`:it.end?`Завершено ${fmtRu(it.end)}<br>`:''}${mins?`Чистое время: ${fmtMin(mins)}<br>`:''}${d&&it.total?`В среднем ${num(it.total/d)} стр./день`:''}${!it.total?'<br>Укажите число страниц (✎), чтобы считать статистику':''}</div></div>`}
+ const tabs=[['progress','Прогресс'],[it.kind==='book'?'quotes':'works',K.works],...(it.kind==='color'?[['pdf','PDF']]:[]),['notes','Заметки']];
+ let body='';
+ if(ui.dtab==='progress'){const run=S.timer&&S.timer.id===it.id;body=`<div class="card"><div class="timer" ${run?'data-timer':''}>${run?clock(Date.now()-S.timer.start):'00:00'}</div>${run?`<button class="btn wide" data-act="timerStop" data-id="${it.id}">⏹ Стоп и записать</button>`:`<button class="btn wide" data-act="timerStart" data-id="${it.id}">▶ Начать ${it.kind==='book'?'читать':'раскрашивать'}</button>`}<button class="btn ghost wide" style="margin-top:8px" data-act="addSession" data-id="${it.id}">＋ Записать вручную</button></div>
+ <h3>Сеансы</h3>${it.sessions.length?`<div class="card">${it.sessions.slice().sort((a,b)=>b.date.localeCompare(a.date)).map(s=>`<div class="srow"><span>${fmtRu(s.date)}<br><span class="muted">${s.pages?s.pages+' стр.':''}${s.pages&&s.minutes?' · ':''}${s.minutes?fmtMin(s.minutes):''}${s.pageId?' · работа':''}</span></span><button class="x" data-act="delSession" data-id="${it.id}" data-s="${s.id}">✕</button></div>`).join('')}</div>`:'<p class="muted">Пока нет записей. Запустите таймер или добавьте сеанс вручную.</p>'}`}
+ else if(ui.dtab==='quotes'){body=`<button class="btn wide" data-act="addQuote" data-id="${it.id}">＋ Цитата (можно с фото страницы)</button>${it.quotes.map(q=>`<div class="quote">${q.img?`<img data-img="${q.img}" alt="">`:''}<q>${esc(q.text)}</q><div class="muted">${q.page?'стр. '+esc(q.page)+' · ':''}${fmtRu(q.date)}</div><button class="x" data-act="editQuote" data-id="${it.id}" data-q="${q.id}">✎</button><button class="x" data-act="delQuote" data-id="${it.id}" data-q="${q.id}">✕</button></div>`).join('')||'<p class="muted">Цитат пока нет.</p>'}`}
+ else if(ui.dtab==='pdf'){const pd=it.pdfs||[];body=`<label class="btn wide" style="margin-bottom:12px">📄 Добавить PDF (ответы, схемы)<input type="file" accept="application/pdf,.pdf" multiple hidden data-pdf data-id="${it.id}"></label>${pd.map(p=>`<div class="card"><b style="word-break:break-all">${esc(p.name)}</b><div class="muted">${num(p.size/1048576)} МБ · ${fmtRu(p.added)}</div><div class="row" style="margin-top:8px"><a class="btn sm" data-pdfid="${p.id}" href="#" target="_blank" rel="noopener">Открыть</a><button class="btn danger sm" data-act="delPdf" data-id="${it.id}" data-p="${p.id}">Удалить</button></div></div>`).join('')||'<p class="muted">Здесь можно хранить PDF с ответами к раскраске: какие цвета и где использовать.</p>'}`}
+ else if(ui.dtab==='works'){body=`<button class="btn wide" data-act="addWork" data-id="${it.id}" style="margin-bottom:12px">＋ Добавить страницу / работу</button><p class="muted">Фото раскрашенной страницы и комментарий видны только вам. Страница автоматически считается в прогрессе.</p><div class="grid">${it.pages.slice().sort((a,b)=>(+a.num||0)-(+b.num||0)).map(p=>`<div class="wk" data-act="openWork" data-id="${it.id}" data-w="${p.id}">${p.img?`<img data-img="${p.img}" alt="">`:''}<b>стр. ${esc(p.num||'?')}</b></div>`).join('')}</div>`}
+ else{body=`<form data-form="note" data-id="${it.id}"><textarea name="text" rows="3" placeholder="Новая заметка" required></textarea><button class="btn wide" style="margin:8px 0 12px">Добавить заметку</button></form>${it.notes.slice().reverse().map(n=>`<div class="card"><div style="white-space:pre-wrap">${esc(n.text)}</div><div class="muted">${fmtRu(n.date)} <button class="x" data-act="delNote" data-id="${it.id}" data-n="${n.id}">✕</button></div></div>`).join('')}`}
+ return head(esc(it.title),`<button class="ic" data-act="editItem" data-id="${it.id}">✎</button>`)+
+ `<div class="card top"><div class="cov">${coverHTML(it)}</div><div style="flex:1;min-width:0"><div class="muted">${esc(it.author)}</div><div class="stars">${[1,2,3,4,5].map(n=>`<button class="star ${n<=it.rating?'on':''}" data-act="rate" data-id="${it.id}" data-v="${n}">★</button>`).join('')}</div><div class="muted">${it.total?it.total+' стр.':'страницы не указаны'}${it.price?' · '+money(it.price):''}</div>${cols.map(c=>`<span class="chip" style="margin:4px 4px 0 0;cursor:default">${esc(c.name)}</span>`).join('')}</div></div>
+ <div class="seg">${ST.slice(1).map(([s])=>`<button class="${it.status===s?'on':''}" data-act="setStatus" data-id="${it.id}" data-v="${s}">${K[s]}</button>`).join('')}</div>
+ <div class="card"><div class="row" style="justify-content:space-between"><b>${it.progress||0}${it.total?' / '+it.total:''} стр.</b><button class="btn ghost sm" data-act="setProgress" data-id="${it.id}">Изменить</button></div>${it.total?`<div class="bar"><i style="width:${pct(it)}%"></i></div><div class="muted">${pct(it)}%</div>`:''}</div>${done}
+ <div class="tabs">${tabs.map(([k,l])=>`<button class="${ui.dtab===k?'on':''}" data-act="dtab" data-v="${k}">${l}</button>`).join('')}</div>${body}`}
+
+function itemForm(it,kind){const e=it||{kind,title:'',author:'',total:'',price:'',bought:'',status:'want',cover:'',cols:[],rating:0,start:'',end:''};const K=KL[e.kind];
+ return head(it?'Изменить':K.add)+`<form data-form="item" data-id="${it?it.id:''}" data-kind="${e.kind}">${photoField('cover',e.cover,'Обложка',700)}
+ <label>Название<input name="title" required value="${esc(e.title)}"></label>
+ <label>${K.author}<input name="author" value="${esc(e.author)}"></label>
+ <div class="row2"><label>Страниц<input name="total" type="number" min="0" inputmode="numeric" value="${e.total||''}"></label><label>Цена, ${esc(S.settings.cur)}<input name="price" type="number" min="0" step="any" inputmode="decimal" value="${e.price==null?'':e.price}"></label></div>
+ <div class="row2"><label>Дата покупки<input type="date" name="bought" value="${e.bought||''}"></label><label>Оценка<select name="rating">${[0,1,2,3,4,5].map(n=>`<option value="${n}" ${e.rating===n?'selected':''}>${n?'★'.repeat(n):'—'}</option>`).join('')}</select></label></div>
+ <label>Статус<select name="status">${['want','doing','done'].map(s=>`<option value="${s}" ${e.status===s?'selected':''}>${K[s]}</option>`).join('')}</select></label>
+ <div class="row2"><label>Начато<input type="date" name="start" value="${e.start||''}"></label><label>Закончено<input type="date" name="end" value="${e.end||''}"></label></div>
+ ${S.collections.length?`<label>Коллекции</label><div class="chips" style="flex-wrap:wrap">${S.collections.map(c=>`<label class="chip"><input type="checkbox" name="cols" value="${c.id}" ${e.cols.includes(c.id)?'checked':''}>${esc(c.name)}</label>`).join('')}</div>`:''}
+ <button class="btn wide" style="margin-top:8px">Сохранить</button>${it?`<button type="button" class="btn danger wide" style="margin-top:10px" data-act="delItem" data-id="${it.id}">Удалить</button>`:''}</form>`}
+
+/* ---------- статистика ---------- */
+function statsData(){const {kind,period,ref,metric}=ui.stats;const ev=allEvents(kind);const y=ref.getFullYear(),m=ref.getMonth();let from,to,label;
+ if(period==='month'){from=`${y}-${pad(m+1)}-01`;to=fmtDate(new Date(y,m+1,0));label=cap(new Date(y,m,1).toLocaleDateString('ru-RU',{month:'long',year:'numeric'}))}
+ else if(period==='year'){from=`${y}-01-01`;to=`${y}-12-31`;label=String(y)}
+ else{const ds=ev.map(e=>e.date).concat(S.items.filter(i=>i.start).map(i=>i.start)).sort();from=ds[0]||today();to=today();label='За всё время'}
+ const inR=d=>d>=from&&d<=to;const evs=ev.filter(e=>inR(e.date));
+ const pages=sum(evs,e=>e.pages),minutes=sum(evs,e=>e.minutes);
+ const activeDays=new Set(evs.filter(e=>!e.syn&&(e.pages||e.minutes)).map(e=>e.date)).size;
+ const endEff=to<today()?to:today();const days=Math.max(1,diffDays(from,endEff)+1);
+ const items=S.items.filter(i=>kind==='all'||i.kind===kind);
+ const finished=items.filter(i=>i.status==='done'&&i.end&&inR(i.end));
+ let buckets=[];
+ if(period==='month'){const n=new Date(y,m+1,0).getDate();for(let i=1;i<=n;i++)buckets.push({l:(i===1||i%5===0)?i:'',k:`${y}-${pad(m+1)}-${pad(i)}`})}
+ else{let cur=period==='year'?new Date(y,0,1):new Date(parseDate(from).getFullYear(),parseDate(from).getMonth(),1);const last=period==='year'?new Date(y,11,1):new Date();while(cur<=last){buckets.push({l:cur.toLocaleDateString('ru-RU',{month:'short'}).replace('.','').slice(0,3),k:`${cur.getFullYear()}-${pad(cur.getMonth()+1)}`});cur=new Date(cur.getFullYear(),cur.getMonth()+1,1)}buckets=buckets.slice(-24)}
+ const vals=buckets.map(b=>sum(evs.filter(e=>e.date.startsWith(b.k)),e=>e[metric]));
+ const priced=items.filter(i=>i.price>0);const spentIn=sum(priced.filter(i=>inR(i.bought||i.added)),i=>i.price);
+ return {label,from,to,pages,minutes,activeDays,days,finished,buckets,vals,priced,spentIn,items,evs}}
+function chartSVG(vals,buckets,unit){const W=320,H=150,p=14,mx=Math.max(1,...vals),bw=(W-2*p)/vals.length;let s=`<svg viewBox="0 0 ${W} ${H}" class="chart"><text x="${p}" y="10" font-size="10" fill="var(--muted)">макс. ${num(mx)} ${unit}</text>`;vals.forEach((v,i)=>{const h=(H-44)*v/mx;s+=`<rect x="${p+i*bw+bw*.12}" y="${H-22-h}" width="${bw*.76}" height="${v?Math.max(2,h):0}" rx="${Math.min(4,bw/3)}" fill="var(--accent)"/>`;if(buckets[i].l!=='')s+=`<text x="${p+i*bw+bw/2}" y="${H-7}" text-anchor="middle" font-size="9" fill="var(--muted)">${buckets[i].l}</text>`});return s+'</svg>'}
+function reportText(d){const {kind}=ui.stats;const nb=d.finished.filter(i=>i.kind==='book').length,nc=d.finished.filter(i=>i.kind==='color').length;const L=[`📊 ${d.label}`];if(kind!=='color')L.push(`Прочитано книг: ${nb}`);if(kind!=='book')L.push(`Раскрашено раскрасок: ${nc}`);L.push(`Страниц: ${d.pages} · Время: ${fmtMin(d.minutes)}`,`В среднем в день: ${num(d.pages/d.days)} стр., ${fmtMin(d.minutes/d.days)}`,`Активных дней: ${d.activeDays} из ${d.days}`);if(d.minutes)L.push(`Темп: ${num(d.pages/(d.minutes/60))} стр./час`);if(d.spentIn)L.push(`Потрачено: ${money(d.spentIn)}`);d.finished.forEach(i=>{const dd=i.start&&i.end?diffDays(i.start,i.end)+1:0;L.push(`• ${i.title}${dd?` — ${dd} дн.`:''}${i.total?`, ${i.total} стр.`:''}`)});return L.join('\n')}
+function statsView(){const d=statsData();const {kind,period,metric}=ui.stats;const avgOf=k=>{const a=S.items.filter(i=>i.kind===k&&i.price>0);return a.length?sum(a,i=>i.price)/a.length:0};
+ const unit=metric==='pages'?'стр.':'мин';
+ return `<h1>Статистика</h1>
+ <div class="seg">${[['all','Всё'],['book','Книги'],['color','Раскраски']].map(([k,l])=>`<button class="${kind===k?'on':''}" data-act="sKind" data-v="${k}">${l}</button>`).join('')}</div>
+ <div class="seg">${[['month','Месяц'],['year','Год'],['all','Всё время']].map(([k,l])=>`<button class="${period===k?'on':''}" data-act="sPeriod" data-v="${k}">${l}</button>`).join('')}</div>
+ <div class="row" style="justify-content:space-between;margin-bottom:10px">${period!=='all'?`<button class="ic" data-act="sNav" data-v="-1">‹</button>`:'<span></span>'}<b style="font-size:18px">${d.label}</b>${period!=='all'?`<button class="ic" data-act="sNav" data-v="1">›</button>`:'<span></span>'}</div>
+ <div class="stats"><div class="tile"><b>${d.finished.length}</b><span>завершено</span></div><div class="tile"><b>${d.pages}</b><span>страниц</span></div><div class="tile"><b>${fmtMin(d.minutes)}</b><span>общее время</span></div><div class="tile"><b>${num(d.pages/d.days)}</b><span>стр. в день (в среднем)</span></div><div class="tile"><b>${fmtMin(d.minutes/d.days)}</b><span>в среднем в день</span></div><div class="tile"><b>${d.activeDays}</b><span>активных дней из ${d.days}</span></div>${d.minutes?`<div class="tile"><b>${num(d.pages/(d.minutes/60))}</b><span>стр. в час</span></div>`:''}${d.activeDays?`<div class="tile"><b>${num(d.pages/d.activeDays)}</b><span>стр. в активный день</span></div>`:''}</div>
+ <div class="card"><div class="seg" style="margin-bottom:6px"><button class="${metric==='pages'?'on':''}" data-act="sMetric" data-v="pages">Страницы</button><button class="${metric==='minutes'?'on':''}" data-act="sMetric" data-v="minutes">Минуты</button></div>${d.vals.some(v=>v)?chartSVG(d.vals,d.buckets,unit):'<p class="muted" style="text-align:center">Нет данных за период</p>'}</div>
+ <h3>Завершено за период</h3>${d.finished.length?d.finished.map(i=>{const dd=i.start&&i.end?diffDays(i.start,i.end)+1:0;const mn=sum(i.sessions,s=>s.minutes);return `<div class="card" data-act="openItem" data-id="${i.id}" style="cursor:pointer"><b>${KL[i.kind].icon} ${esc(i.title)}</b><div class="muted">${i.total?i.total+' стр. · ':''}${dd?`за ${dd} дн. · `:''}${mn?fmtMin(mn)+' · ':''}${dd&&i.total?num(i.total/dd)+' стр./день':''}</div></div>`}).join(''):'<p class="muted">Пока ничего.</p>'}
+ <h3>Деньги</h3><div class="stats"><div class="tile"><b>${money(d.spentIn)}</b><span>потрачено за период</span></div><div class="tile"><b>${money(sum(d.priced,i=>i.price))}</b><span>всего потрачено</span></div>${kind!=='color'?`<div class="tile"><b>${money(avgOf('book'))}</b><span>средняя цена книги</span></div>`:''}${kind!=='book'?`<div class="tile"><b>${money(avgOf('color'))}</b><span>средняя цена раскраски</span></div>`:''}</div>
+ <button class="btn ghost wide" data-act="copyReport">📋 Скопировать отчёт за период</button>`}
+
+/* ---------- маркеры ---------- */
+const ARCHIVE=[{"b": "Flysea", "s": "FS-4905 Maillard (коричневый)", "c": "764#c4bab5;474#b4918c;502#aca28b;065#fcebe3;618#8b6b53;480#a38a82;232#61534c;161#3d332a;426#6c5b53;464#534b3d;781#543332;439#4a433c;724#926a64;518#532323;244#32231c;680#3b3b3b;759#7b444b;466#93725c;501#a37b7b;760#6c3235;762#55433c;043#332e29;022#baa29d;943#6c5d5a"}, {"b": "Flysea", "s": "FS-4904 Blue (синий)", "c": "627#b4dcca;628#83c2cb;220#0c82ab;214#5c8ab2;298#53abd3;387#235ba3;279#4d7a9b;006#d1dadd;025#137bbb;650#abdcfe;617#2b4c7a;253#3c64a2;608#537bab;616#0b7292;537#8ac3d2;204#cbf3fc;219#0b4b6b;601#0b83d3;673#233b7b;011#233c5b;399#6394a3;190#243b6c;194#326b92;119#135274"}, {"b": "Flysea", "s": "FS-4904 Dopamine (яркий)", "c": "923#eaeb8b;102#3b2c00;902#83bc92;293#9bc24b;930#dbe29b;916#bdd292;912#fddbdb;651#dceafe;222#63bbc4;801#a3f1ff;273#65649b;251#a18dab;746#6a8ab3;156#e39a83;063#e1e5fd;212#d35b7b;803#ffbcea;933#fdd3eb;802#fecdca;040#fddcab;602#bbfcfb;932#db937b;417#db6c63;220#a4f3fe"}, {"b": "Flysea", "s": "FS-4905 Gray Brown (серо-коричневый)", "c": "600#f3f3f3;686#a2a19c;610#818589;680#e3e3e3;015#717274;042#b4b4b2;430#595c5d;043#34312c;611#131313;244#342a23;439#44423b;752#d2ccbb;333#727274;558#333333;559#cbcbcb;171#817d7a;323#938c82;237#4b5a63;542#3d414a;761#4b3431;174#25292c;175#414c4d;233#8d8981;540#424d54"}, {"b": "Flysea", "s": "FS-4904 Purple (фиолетовый)", "c": "263#d2c6dc|грязно-лиловый;530#896ca3|розово-лиловый;643#8a6a95|сиреневый туман;208#72639c|лавандовый;261#3c012b|фиолетовый шалфей;613#5a436b|виноградный;623#937bab|светло-фиолетовый;607#6469a2|фиолетовый;678#3b2d5a|ежевичный;249#522d5b|аметистовый;804#8b4b79|пурпурный орхидея;240#91548c|розовый кварц;651#6c7aac|сиреневый туман;273#6c649b|фиалковый туман;766#6a4b73|тёмно-фиолетовый;076#3a1a34|ежевичный;612#ca8296|пудрово-розовый;207#917d99|дымчатая лила;706#524d92|фиолетовый;358#62495d|фиолетовый бархат;258#624383|кристаллический фиолетовый;068#6d638b|лиловый ветер;532#695b9b|сиреневый лотос;344#aca1c2|светло-лиловый"}, {"b": "Flysea", "s": "FS-4904 Red (красный)", "c": "605#fed3db;757#fee2d4;759#fce2e2;486#fddbd2;781#634344;760#8c6263;031#fde2dc;619#9a7b7d;664#fdd4d3;203#fedbd4;417#e27363;355#fddbca;168#fce4e2;185#a35363;523#fedbd3;519#642a2b;354#fce3d2;518#4b2a2b;761#4a3432;144#a36353;753#fddbdb;525#fedbd4;160#6c4143;347#fed4d3"}, {"b": "Flysea", "s": "FS-4904 Sweet Pink (розовый)", "c": "704#ecdadb;658#fddcea;655#fedbf2;110#c37ba3;904#431b23;933#fedcf2;912#fdd2d4;004#feccda;606#fddbfb;377#ab5c7c;682#7a4c65;352#93436b;212#fdcad4;014#fdcadb;555#fddbd4;928#fedcda;183#fdd3e3;408#2b1324;036#e3acba;206#dbbccc;803#ffcbf3;743#9c7283;376#d36b89;320#ead2cb"}, {"b": "Flysea", "s": "FS-4904 Green (зелёный)", "c": "744#e2f4da;225#dbf2db;614#82b383;296#b5c382;634#4a634c;609#a2ebe1;293#75aa54;588#223b14;241#b3c473;622#5b8473;362#3b5b45;561#2b9b74;747#1a935b;228#1b2b02;027#b9cbbc;229#9db98c;575#41543a;582#514c33;393#2c422c;424#b2c473;385#2a2b02;351#2aac93;227#a2b49a;346#33b283"}, {"b": "Flysea", "s": "FS-4904 Red Yellow (красно-жёлтый)", "c": "200#f1edcb;115#342b00;603#3a1a00;597#fee3b3;615#432400;656#e3c393;626#f4f2cb;923#dadb73;485#fddcd2;605#fdc3cb;757#934a43;518#4c2324;102#433b00;930#d4da83;087#e3e3a4;122#feebbb;144#a35a4b;786#fee4ab;148#f3c484;619#8a6c6b;922#eadcb2;652#aca26b;752#cdcab2;129#feeaac"}, {"b": "Languo", "s": "288 акрил", "c": "GB-401#fdfdfd;GB-403#bababa;PU-302#caadcc;PC-802#f3bdd5;PU-301#e8ddeb;HC-609#c4c4c4;BR-704#e3bd99;GB-402#dcdcdc;PC-814#da8492;YE-136#e3991a;PC-816#ac8a92;CB-907#4a3c34;DB-163#9dbbb9;DB-169#225b72;RY-10#eb6103;BR-713#daa264;DS-184#8c4a4c;BR-702#e2dccd;GB-404#8a8a8a;PU-304#6c64ab;HC-139#eb7aa1;LC-116#eb7392;HC-131#83c9bd;CS-149#bc8475;GR-102#dbebda;LC-117#db828c;HC-606#f4ac6a;GB-407#a9a4a0;CB-910#534d33;DB-164#8db8b4;DB-167#13737c;RY-12#cb5414;BR-714#aa7c61;DS-189#635344;BR-706#ac937b;GB-405#211615;PU-305#523e84;PU-308#e4619c;LC-118#d37564;GR-107#539463;RY-08#7b2c21;CB-901#296461;LC-115#ecabbc;CS-511#f9b57b;GB-411#b2b1b4;SG-159#0a5433;DB-165#6b9a9b;DB-168#046d83;RY-11#e94d44;BR-715#8a6a4b;DS-188#81634c;CB-906#64413a;CB-902#144954;CB-908#3b4263;PC-807#ca516c;LC-112#f3947a;CB-903#515545;BR-709#62433a;PC-806#e34c7d;HC-601#f9ccd3;YE-135#fad27a;CS-148#c3a59c;SG-158#4c643b;GR-114#0b9c9c;BL-214#0b84a3;RY-13#b33922;BR-708#715541;DS-187#a17355;RY-09#9a5b4b;GR-109#3b7159;BL-209#3b448b;PU-306#934299;LC-114#db0922;BL-207#1c4b7c;BR-707#925a4a;PU-303#a382b2;CS-146#f4d2d1;YE-134#fadd7b;BR-703#d5c5b4;SG-157#6b7343;DB-166#1b8583;BL-213#1395bb;RY-14#911a22;GB-412#4c4c49;DS-183#9b744b;RY-07#9b2122;GR-108#0a856c;BL-208#426ca3;CS-509#dcae9b;LC-113#e35a4a;PC-809#833451;GB-406#82726c;PU-307#c24c94;PC-801#fbe5e3;YE-123#fbe123;BR-711#cbc4ab;SG-154#8c9a5c;GR-115#027963;BL-212#036bb3;PC-808#ab4b6b;PU-315#731c6c;DS-182#b98d62;RY-06#e41b1a;GR-106#7ab474;BL-206#54a3cc;CS-508#f2aabc;RY-04#f3936b;CB-904#54445a;HC-135#f3a10c;PC-804#eb8aab;PC-810#fcebf1;HC-602#f5ed6a;GB-408#d5d1c5;GR-112#7b9b5a;GR-113#139d71;BL-211#128bcb;PC-815#9c5472;PU-314#7d62a3;RY-15#db6a33;RY-05#eb5332;GR-105#a1bd74;BL-205#83cdec;CS-507#f4ae9b;YE-125#f4b002;CB-909#525971;YE-128#d2bb63;HC-607#f3adb2;PU-310#f1dde8;YE-132#ecea94;BR-712#e3d1c2;GR-111#a4d073;SG-156#729c7d;BL-210#02a1ea;PC-813#c24c75;HC-605#9c99ca;DS-185#c27962;YE-126#ec8024;GR-104#d8e482;BL-204#cae9f5;CS-506#fbdacc;YE-127#d3a942;CB-905#6d515c;YE-124#faca04;HC-136#eb99bc;CS-144#f9eae2;YE-130#fcfccb;GB-409#eae5db;HC-132#a9d15b;SG-155#6cac89;HC-604#6cc0eb;PC-812#e46ca8;PU-312#bbbcdb;DS-186#c39373;RY-03#f4c25c;HC-603#c2d56b;BL-203#6ac3cb;CS-143#fbd2c3;HC-608#dac47a;PC-805#c4548d;YE-122#f3ed6a;CS-147#ecbdba;CS-502#fbeaeb;YE-131#f8f2cb;GB-410#e2e1dc;HC-133#e5ea73;SG-153#a2c084;HC-138#84d1f3;PC-803#f2aac0;HC-137#c49ac3;DS-181#ebb47c;RY-02#fdec02;GR-103#add4b3;BL-202#94d0d2;CS-503#fbf3e5;YE-129#ecd373;LC-119#b45261;YE-121#fbf8a4;LC-111#f4c4bc;CS-505#fbede1;CS-510#fbf0d2;CS-504#fae2c4;YE-133#e2d953;SG-152#becda9;DB-162#a3ccdc;PC-811#eca2c3;PU-313#bcabbc;LC-197#fbf4e5;RY-01#fcfabb;GR-101#ebf3e9;BL-201#daebe5;CS-501#faf5f5;HC-134#f5f10b;BR-705#bb9574;CS-141#fcfaed;CS-145#f4e2b3;BR-701#fcf1dc;CS-142#fbf4da;BR-710#f1f0dd;GR-110#ebf1bc;SG-151#dbe5b3;DB-161#acd5d4;PU-309#f3bad2;PU-311#eae5f1;LC-196#fbede5;DB-1611#91adb4;AG-171#d1d3d2;PC-817#f2a8c5;YE-1210#eae1ab;DB-1612#6ba2b1;PU-320#5d6189;LC-1110#e5dad2;AG-174#b9c2b2;PU-316#d3ccda;YE-1212#b1a579;AG-173#bccbcc;PU-319#7a4583;AG-178#c4a99d;GR-1013#9cc8ab;PU-321#abacbc;LC-198#fcf9e4;GR-1012#c2cd8b;AG-176#93998b;AG-172#bec2c4;PC-818#da4275;AG-179#a59289;GR-1010#4bbaa1;PU-318#939db3;LC-199#f5f4f1;GR-1011#b3c463;LC-195#f3f1f5;YE-1211#ccbd83;DB-1610#8aaac2;BL-215#1b83c3;AG-177#c4bcad;AG-175#9ca992;PU-317#bbbacc;LC-191#fbfde4;LC-192#f1f5e3;LC-194#e5f3fa;LC-193#eaf2ed;SG-221#9bdae4;PC-233#ebd0e4;AG-245#cbc9d1;BL-257#d6e0e9;SG-222#64c4b9;PC-234#dcb2c2;AG-246#d3c5b9;BL-258#ced0dc"}];
+function loadArchive(){let n=0;ARCHIVE.forEach(a=>a.c.split(';').forEach(t=>{const m=t.match(/^(.+?)(#[0-9a-f]{6})(?:\|(.*))?$/);if(!m)return;if(S.markers.some(x=>x.brand===a.b&&x.set===a.s&&x.code===m[1]))return;S.markers.push({id:uid(),brand:a.b,set:a.s,code:m[1],name:m[3]||'',hex:m[2],owned:true});n++}));return n}
+const gkey=m=>m.set?`${m.brand} · ${m.set}`:m.brand;
+const brands=()=>[...new Set(S.markers.map(m=>m.brand))].sort();
+function markerListHTML(){let a=S.markers;if(ui.mo==='own')a=a.filter(m=>m.owned);if(ui.mb)a=a.filter(m=>m.brand===ui.mb);if(ui.mq){const q=ui.mq.toLowerCase();a=a.filter(m=>(m.code+' '+m.name).toLowerCase().includes(q))}
+ if(!S.markers.length)return `<div class="empty"><div class="big">🖍️</div><p>Здесь архив наборов. Нажмите 🧩, сфотографируйте таблицу цветов набора — приложение само считает цвета. Или добавьте списком 📋.</p></div>`;
+ if(!a.length)return '<p class="muted">Ничего не найдено</p>';
+ const by={};a.forEach(m=>(by[gkey(m)]=by[gkey(m)]||[]).push(m));
+ return Object.keys(by).sort().map(b=>{const all=S.markers.filter(m=>gkey(m)===b);const own=all.filter(m=>m.owned).length;return `<div class="bh"><b>${esc(b)} <span class="muted">${own}/${all.length} у меня</span></b><span><button class="chip" data-act="brandOwn" data-b="${esc(b)}" data-v="1">Все мои</button> <button class="chip" data-act="brandOwn" data-b="${esc(b)}" data-v="0">Снять</button></span></div><div class="mgrid">${by[b].sort((x,y)=>x.code.localeCompare(y.code,undefined,{numeric:true})).map(m=>`<button class="mk ${m.owned?'own':''}" data-act="editMarker" data-id="${m.id}"><span class="sw" style="background:${m.hex}"></span><b>${esc(m.code)}</b><small>${esc(m.name)}</small>${m.owned?'<i>✓</i>':''}</button>`).join('')}</div>`}).join('')}
+function markersView(){const own=S.markers.filter(m=>m.owned).length;
+ return `<h1>Маркеры<span class="btns"><button class="ic" data-act="scanChart" title="Таблица цветов с фото">🧩</button><button class="ic" data-act="importMarkers" title="Импорт списком">📋</button><button class="ic" data-act="newMarker" style="background:var(--accent);color:#fff;box-shadow:none">＋</button></span></h1>
+ <div class="seg"><button class="${ui.mm==='list'?'on':''}" data-act="mm" data-v="list">Мои цвета</button><button class="${ui.mm==='match'?'on':''}" data-act="mm" data-v="match">Подбор по фото</button></div>
+ ${ui.mm==='list'?`<div class="muted" style="margin-bottom:8px">Всего: ${S.markers.length} · у меня: ${own}. Нажмите на цвет, чтобы изменить или отметить «есть у меня».</div>
+ <input id="mq" data-bind="mq" type="search" placeholder="Поиск по коду" value="${esc(ui.mq)}" style="margin-bottom:8px">
+ <div class="chips"><button class="chip ${ui.mo==='all'?'on':''}" data-act="mo" data-v="all">Все</button><button class="chip ${ui.mo==='own'?'on':''}" data-act="mo" data-v="own">Только мои</button>${brands().map(b=>`<button class="chip ${ui.mb===b?'on':''}" data-act="mb" data-v="${esc(b)}">${esc(b)}</button>`).join('')}</div><div id="mlist">${markerListHTML()}</div>`:matchView()}`}
+function matchView(){const M=ui.match;return `<div class="card"><label class="btn wide">📷 Выбрать фото раскраски<input type="file" accept="image/*" hidden id="matchFile"></label>
+ <div class="seg" style="margin-top:10px"><button class="${M.src==='own'?'on':''}" data-act="mSrc" data-v="own">Мои маркеры</button><button class="${M.src==='all'?'on':''}" data-act="mSrc" data-v="all">Весь каталог</button></div>
+ <select id="mBrand" data-act="mBrand"><option value="">Все бренды</option>${brands().map(b=>`<option ${M.brand===b?'selected':''}>${esc(b)}</option>`).join('')}</select>
+ <div class="cv-wrap" ${M.blob?'':'hidden'}><canvas id="mcv"></canvas><div class="muted">Нажмите на фото — подберу маркер к этому цвету. Ниже — основные цвета картинки.</div></div>
+ <div class="row" style="margin-top:8px"><input id="mHex" placeholder="или введите цвет #RRGGBB" style="flex:1"><button class="btn ghost" data-act="mAddHex">Подобрать</button></div></div><div id="mres"></div>`}
+function nearest(hex,n=3,onlyOwn){const M=ui.match;const pool=S.markers.filter(m=>(!onlyOwn||m.owned)&&(!M.brand||m.brand===M.brand));const seen=new Set();return pool.map(m=>({m,d:dE(hex,m.hex)})).sort((a,b)=>a.d-b.d).filter(r=>{const k=r.m.brand+'|'+r.m.code;if(seen.has(k))return false;seen.add(k);return true}).slice(0,n)}
+const chipM=(r,mark)=>{const [l,c]=qual(r.d);return `<span class="mc"><span class="sw" style="background:${r.m.hex}"></span><span><b>${esc(r.m.brand)} ${esc(r.m.code)}</b>${r.m.owned&&mark?' ✓':''}<br><span class="${c}">${l}</span></span></span>`};
+function matchResults(){const M=ui.match;const el=$('#mres');if(!el)return;if(!S.markers.length){el.innerHTML='<p class="muted">Сначала добавьте маркеры на вкладке «Мои цвета».</p>';return}
+ const own=M.src==='own';if(own&&!S.markers.some(m=>m.owned)){el.innerHTML='<p class="muted">Нет маркеров, отмеченных «есть у меня». Отметьте их или переключитесь на «Весь каталог».</p>';return}
+ const targets=[...M.picked.map(h=>({h,p:1})),...(M.palette||[]).map(h=>({h,p:0}))];
+ if(!targets.length){el.innerHTML='';return}
+ el.innerHTML=`<div class="card">${targets.map(t=>{const r=nearest(t.h,3,own);let extra='';if(own&&r[0]&&r[0].d>14){const c=nearest(t.h,1,false)[0];if(c&&!c.m.owned)extra=`<div class="muted" style="width:100%">У вас нет близкого цвета. В каталоге ближе всего: </div>${chipM(c,true)}`}
+ return `<div class="mrow"><span class="sw" style="background:${t.h}" title="${t.h}"></span><span class="muted">${t.p?'выбрано':'цвет'}<br>${t.h}</span>${r.map(x=>chipM(x,!own)).join('')}${extra}</div>`}).join('')}</div>`}
+function initMatch(){const M=ui.match;matchResults();if(!M.blob)return;const cv=$('#mcv');if(!cv)return;drawBlob(M.blob,cv,900).then(()=>{if(!M.palette){M.palette=extractPalette(cv,10)}matchResults()});cv.onclick=e=>{const r=cv.getBoundingClientRect();M.picked.unshift(pixelHex(cv,(e.clientX-r.left)*cv.width/r.width,(e.clientY-r.top)*cv.height/r.height));M.picked=M.picked.slice(0,8);matchResults()}}
+
+/* ---------- настройки ---------- */
+function settingsView(){const used=S.items.length;return `<h1>Ещё</h1>
+ <div class="card"><b>🔒 Приватность</b><p class="muted">Все данные хранятся только в памяти этого браузера. Никуда не отправляются и другим не видны.</p></div>
+ <h3>Тема</h3><div class="themes">${Object.entries(THEMES).map(([k,[n,c]])=>`<button class="th ${S.settings.theme===k?'on':''}" data-act="theme" data-v="${k}"><i style="background:${c}"></i>${n}</button>`).join('')}</div>
+ <h3>Защита</h3><div class="card"><div class="muted" style="margin-bottom:8px">PIN-код при входе — защита от случайного взгляда (данные не шифруются).</div><button class="btn ghost wide" data-act="setPin">${S.settings.pin?'Изменить / убрать PIN':'Поставить PIN'}</button>${S.settings.pin?'<button class="btn ghost wide" style="margin-top:8px" data-act="lockNow">Заблокировать сейчас</button>':''}</div>
+ <h3>Резервная копия</h3><div class="card"><div class="muted" style="margin-bottom:8px">Safari на iPhone может очищать данные сайтов. Раз в неделю сохраняйте копию (в «Файлы» / iCloud). ${S.settings.lastBackup?'Последняя: '+fmtRu(S.settings.lastBackup):'<b style="color:var(--danger)">Копии ещё не было.</b>'}</div><button class="btn wide" data-act="export">⬇️ Сохранить копию</button><label class="btn ghost wide" style="margin-top:8px">⬆️ Восстановить из копии<input type="file" accept=".json,application/json" hidden id="importFile"></label></div>
+ <h3>Прочее</h3><div class="card"><label>Валюта<input value="${esc(S.settings.cur)}" data-bind="cur" maxlength="4"></label><div class="muted">Записей: ${used} · маркеров: ${S.markers.length}</div><button class="btn ghost wide" style="margin-top:8px" data-act="loadArc">Загрузить готовые наборы (Flysea, Languo)</button><button class="btn ghost wide" style="margin-top:8px" data-act="cleanImgs">Удалить неиспользуемые фото</button><button class="btn danger wide" style="margin-top:8px" data-act="resetAll">Стереть всё</button></div>
+ <div class="card"><b>Как поставить на iPhone</b><p class="muted">Откройте ссылку на приложение в Safari → «Поделиться» → «На экран “Домой”». Дальше оно запускается с иконки на весь экран и работает без интернета (интернет нужен только для распознавания текста с фото). Файл, открытый напрямую из «Файлов», данные не сохранит.</p></div>`}
+
+/* ================= действия ================= */
+const A={},FORMS={};
+A.close=()=>closeLayer();
+A.tab=el=>{ui.tab=el.dataset.v;ui.q='';render();$('#main').scrollTop=0};
+A.fs=el=>{ui.fs=el.dataset.v;render()};
+A.colF=el=>{ui.col=el.dataset.v;render()};
+A.mm=el=>{ui.mm=el.dataset.v;render()};
+A.mo=el=>{ui.mo=el.dataset.v;render()};
+A.mb=el=>{ui.mb=ui.mb===el.dataset.v?'':el.dataset.v;render()};
+A.mSrc=el=>{ui.match.src=el.dataset.v;render()};
+A.mBrand=()=>{};
+A.mAddHex=()=>{let h=$('#mHex').value.trim();if(!/^#?[0-9a-f]{6}$/i.test(h))return toast('Формат #RRGGBB');if(h[0]!=='#')h='#'+h;ui.match.picked.unshift(h.toLowerCase());$('#mHex').value='';matchResults()};
+A.rmPhoto=el=>{const pf=el.closest('[data-pf]');pf.querySelector('input[type=hidden]').value='';pf.querySelector('.pf-prev').textContent='Нет фото';el.remove()};
+A.newItem=()=>openLayer(()=>itemForm(null,curKind()));
+A.editItem=el=>{const it=getItem(el.dataset.id);openLayer(()=>itemForm(it))};
+A.openItem=el=>{ui.dtab='progress';openLayer(detailHTML,{live:true,props:{id:el.dataset.id}})};
+A.dtab=el=>{ui.dtab=el.dataset.v;refreshLayers()};
+A.delItem=el=>{if(!confirm('Удалить запись вместе с заметками и фото?'))return;const it=getItem(el.dataset.id);[it.cover,...it.quotes.map(q=>q.img),...it.pages.map(p=>p.img),...(it.pdfs||[]).map(p=>p.id)].forEach(dropImg);S.items=S.items.filter(i=>i!==it);if(S.timer&&S.timer.id===it.id)S.timer=null;while(layers.length)closeLayer();commit()};
+A.rate=el=>{const it=getItem(el.dataset.id),v=+el.dataset.v;it.rating=it.rating===v?0:v;commit()};
+A.setStatus=el=>{const it=getItem(el.dataset.id),st=el.dataset.v;it.status=st;if(st==='done'){it.end=it.end||today();if(it.total)it.progress=it.total}else it.end='';if(st==='doing'&&!it.start)it.start=today();commit()};
+A.setProgress=el=>{const it=getItem(el.dataset.id);const v=prompt('Сколько страниц уже '+(it.kind==='book'?'прочитано':'раскрашено')+'?',it.progress||0);if(v===null)return;let n=Math.max(0,parseInt(v)||0);if(it.total)n=Math.min(n,it.total);it.progress=n;if(it.total&&n>=it.total&&it.status!=='done'){it.status='done';it.end=today()}else if(n>0&&it.status==='want'){it.status='doing';it.start=it.start||today()}commit()};
+A.timerStart=el=>{if(S.timer&&S.timer.id!==el.dataset.id&&!confirm('Уже идёт другой таймер. Сбросить его без записи?'))return;S.timer={id:el.dataset.id,start:Date.now()};commit()};
+A.timerStop=el=>{const t=S.timer;if(!t)return;const min=Math.max(1,Math.round((Date.now()-t.start)/60000));S.timer=null;commit();A.addSession({dataset:{id:t.id}},min)};
+A.addSession=(el,min)=>{const id=el.dataset.id;openLayer(()=>head('Сеанс')+`<form data-form="session" data-id="${id}"><label>Дата<input type="date" name="date" value="${today()}" required></label><div class="row2"><label>Страниц<input name="pages" type="number" min="0" inputmode="numeric" value="0"></label><label>Минут<input name="minutes" type="number" min="0" inputmode="numeric" value="${min||''}"></label></div><button class="btn wide">Сохранить</button></form>`)};
+A.delSession=el=>{if(!confirm('Удалить сеанс?'))return;removeSession(getItem(el.dataset.id),el.dataset.s);commit()};
+A.addQuote=el=>quoteForm(el.dataset.id);
+A.editQuote=el=>quoteForm(el.dataset.id,el.dataset.q);
+A.delQuote=el=>{if(!confirm('Удалить цитату?'))return;const it=getItem(el.dataset.id);const q=it.quotes.find(x=>x.id===el.dataset.q);dropImg(q.img);it.quotes=it.quotes.filter(x=>x!==q);commit()};
+function quoteForm(id,qid){const it=getItem(id);const q=qid?it.quotes.find(x=>x.id===qid):{text:'',page:'',img:''};openLayer(()=>head(qid?'Цитата':'Новая цитата')+`<form data-form="quote" data-id="${id}" data-q="${qid||''}">${photoField('img',q.img,'Фото страницы')}<button type="button" class="btn ghost wide" data-act="ocrPhoto" style="margin-bottom:10px">🔍 Распознать текст с фото</button><label>Текст<textarea name="text" rows="6" required>${esc(q.text)}</textarea></label><label>Страница<input name="page" value="${esc(q.page)}" inputmode="numeric"></label><button class="btn wide">Сохранить</button></form>`)}
+A.ocrPhoto=async el=>{const f=el.closest('form');const id=f.elements.img.value;if(!id)return toast('Сначала добавьте фото');runOcr(await store.get('img',id),f.elements.text)};
+A.delNote=el=>{const it=getItem(el.dataset.id);it.notes=it.notes.filter(n=>n.id!==el.dataset.n);commit()};
+A.addWork=el=>workForm(el.dataset.id);
+function workForm(id,wid){const it=getItem(id);const w=wid?it.pages.find(x=>x.id===wid):{num:'',img:'',comment:'',codes:'',date:today()};const s=wid&&w.sid?it.sessions.find(x=>x.id===w.sid):null;
+ openLayer(()=>head(wid?'Работа':'Новая работа')+`<form data-form="work" data-id="${id}" data-w="${wid||''}">${photoField('img',w.img,'Фото страницы')}<div class="row2"><label>Номер страницы<input name="num" value="${esc(w.num)}" inputmode="numeric"></label><label>Дата<input type="date" name="date" value="${w.date}"></label></div><label>Время, минут<input name="minutes" type="number" min="0" inputmode="numeric" value="${s?s.minutes:''}"></label><label>Комментарий<textarea name="comment" rows="3">${esc(w.comment)}</textarea></label><label>Какие маркеры использовала (коды)<input name="codes" value="${esc(w.codes)}"></label><button class="btn wide">Сохранить</button></form>`)}
+A.openWork=el=>{const it=getItem(el.dataset.id);const w=it.pages.find(x=>x.id===el.dataset.w);const s=w.sid?it.sessions.find(x=>x.id===w.sid):null;
+ openLayer(()=>head('Страница '+esc(w.num||''))+`${w.img?`<img data-img="${w.img}" style="width:100%;border-radius:16px;margin-bottom:12px" alt="">`:''}<div class="card"><div class="muted">${fmtRu(w.date)}${s&&s.minutes?' · '+fmtMin(s.minutes):''}</div>${w.comment?`<p style="white-space:pre-wrap">${esc(w.comment)}</p>`:''}${w.codes?`<div class="muted">Маркеры: ${esc(w.codes)}</div>`:''}</div>${w.img?`<button class="btn wide" data-act="matchWork" data-id="${it.id}" data-w="${w.id}">🖍️ Подобрать маркеры по фото</button>`:''}<button class="btn ghost wide" style="margin-top:8px" data-act="editWork" data-id="${it.id}" data-w="${w.id}">Изменить</button><button class="btn danger wide" style="margin-top:8px" data-act="delWork" data-id="${it.id}" data-w="${w.id}">Удалить</button>`)};
+A.editWork=el=>{closeLayer();workForm(el.dataset.id,el.dataset.w)};
+A.delWork=el=>{if(!confirm('Удалить работу?'))return;const it=getItem(el.dataset.id);const w=it.pages.find(x=>x.id===el.dataset.w);dropImg(w.img);if(w.sid)removeSession(it,w.sid);it.pages=it.pages.filter(x=>x!==w);closeLayer();commit()};
+A.matchWork=async el=>{const it=getItem(el.dataset.id);const w=it.pages.find(x=>x.id===el.dataset.w);ui.match.blob=await store.get('img',w.img);ui.match.palette=null;ui.match.picked=[];ui.mm='match';ui.tab='markers';while(layers.length)closeLayer();render()};
+A.delPdf=el=>{if(!confirm('Удалить PDF?'))return;const it=getItem(el.dataset.id);dropImg(el.dataset.p);it.pdfs=(it.pdfs||[]).filter(p=>p.id!==el.dataset.p);commit()};
+A.pdfList=()=>openLayer(()=>{const rows=[];S.items.forEach(it=>(it.pdfs||[]).forEach(p=>rows.push([it,p])));return head('PDF-архив')+(rows.map(([it,p])=>`<div class="card"><b style="word-break:break-all">${esc(p.name)}</b><div class="muted">${esc(it.title)} · ${num(p.size/1048576)} МБ</div><div class="row" style="margin-top:8px"><a class="btn sm" data-pdfid="${p.id}" href="#" target="_blank" rel="noopener">Открыть</a><button class="btn ghost sm" data-act="openItem" data-id="${it.id}">К раскраске</button></div></div>`).join('')||'<p class="muted">PDF добавляются внутри раскраски, на вкладке «PDF».</p>')},{live:true});
+/* коллекции */
+A.manageCols=()=>openLayer(()=>head('Коллекции')+`<form data-form="col" class="row" style="margin-bottom:12px"><input name="name" placeholder="Новая коллекция" required><button class="btn">＋</button></form>${S.collections.map(c=>`<div class="srow"><span>${esc(c.name)} <span class="muted">(${S.items.filter(i=>i.cols.includes(c.id)).length})</span></span><span><button class="x" data-act="renCol" data-id="${c.id}">✎</button><button class="x" data-act="delCol" data-id="${c.id}">✕</button></span></div>`).join('')||'<p class="muted">Например: «Любимое», «На лето», «Подарки». В коллекцию можно добавлять и книги, и раскраски (в форме записи).</p>'}`,{live:true});
+A.renCol=el=>{const c=S.collections.find(x=>x.id===el.dataset.id);const n=prompt('Название',c.name);if(n&&n.trim()){c.name=n.trim();commit()}};
+A.delCol=el=>{if(!confirm('Удалить коллекцию? Записи останутся.'))return;S.collections=S.collections.filter(c=>c.id!==el.dataset.id);S.items.forEach(i=>i.cols=i.cols.filter(c=>c!==el.dataset.id));if(ui.col===el.dataset.id)ui.col='';commit()};
+/* список */
+A.bulk=()=>{const kind=curKind();openLayer(()=>head('Добавить списком')+`<p class="muted">Вставьте список — по строке на название (можно «Название — Автор») — или сфотографируйте список/полку. Затем отметьте то, что уже ${kind==='book'?'прочитано':'раскрашено'}.</p><textarea id="bt" rows="7" placeholder="Мастер и Маргарита — Булгаков&#10;1984 — Оруэлл"></textarea><div class="row2" style="margin-top:8px"><label class="btn ghost">📷 Фото списка<input type="file" accept="image/*" hidden data-ocr="bt"></label><button class="btn" data-act="bulkParse">Разобрать</button></div><div id="bl"></div>`,{props:{kind}})};
+A.bulkParse=()=>{const lines=$('#bt').value.split('\n').map(l=>l.replace(/^\s*(?:[\d]+[.)]|[-•*✓✔☐☑])\s*/,'').trim()).filter(Boolean);if(!lines.length)return toast('Список пуст');$('#bl').innerHTML=`<h3>Проверьте</h3><label class="chip" style="margin-bottom:8px"><input type="checkbox" id="allDone" data-act="allDone">✓ всё уже готово</label>`+lines.map(l=>{const [t,a]=l.split(/\s+[—–-]\s+/);return `<div class="brow"><input type="checkbox" class="inc" checked><input class="bt" value="${esc((t||'').trim())}"><input class="ba" placeholder="Автор / серия" value="${esc((a||'').trim())}"><label class="chip dnl"><input type="checkbox" class="dn">✓ уже готово</label></div>`}).join('')+`<button class="btn wide" style="margin-top:12px" data-act="bulkAdd">Добавить выбранное</button>`};
+A.allDone=el=>document.querySelectorAll('#bl .dn').forEach(c=>c.checked=el.checked);
+A.bulkAdd=()=>{const L=layers[layers.length-1];let n=0;document.querySelectorAll('#bl .brow').forEach(r=>{if(!r.querySelector('.inc').checked)return;const t=r.querySelector('.bt').value.trim();if(!t)return;const done=r.querySelector('.dn').checked;S.items.push({id:uid(),kind:L.kind,title:t,author:r.querySelector('.ba').value.trim(),total:0,price:null,bought:'',status:done?'done':'want',cover:null,cols:[],rating:0,start:'',end:done?today():'',progress:0,sessions:[],quotes:[],notes:[],pages:[],added:today()});n++});closeLayer();commit();toast('Добавлено: '+n)};
+/* маркеры */
+A.newMarker=()=>markerForm();
+A.editMarker=el=>markerForm(S.markers.find(m=>m.id===el.dataset.id));
+function markerForm(m){const e=m||{brand:ui.mb||'',code:'',name:'',hex:'#8466e8',owned:true};openLayer(()=>head(m?'Маркер':'Новый маркер')+`<form data-form="marker" data-id="${m?m.id:''}"><label>Бренд<input name="brand" list="bl2" required value="${esc(e.brand)}" placeholder="GuangNa, Languo…"><datalist id="bl2">${brands().map(b=>`<option value="${esc(b)}">`).join('')}</datalist></label><label>Набор (необязательно)<input name="set" value="${esc(e.set||'')}" placeholder="например: 80 цветов"></label><div class="row2"><label>Код<input name="code" required value="${esc(e.code)}"></label><label>Название<input name="name" value="${esc(e.name)}"></label></div><label>Цвет</label><div class="row" style="margin-bottom:10px"><input type="color" data-hexsync value="${e.hex}"><input name="hex" data-hexsync value="${e.hex}" style="flex:1"></div><div class="row" style="margin-bottom:12px;flex-wrap:wrap"><button type="button" class="btn ghost" data-act="pickPhoto">📷 Цвет с фото</button>${window.EyeDropper?'<button type="button" class="btn ghost" data-act="eyedrop">💧 Пипетка</button>':''}</div><label class="chip" style="margin-bottom:14px"><input type="checkbox" name="owned" ${e.owned?'checked':''}>✓ Есть у меня</label><button class="btn wide" name="act" value="save">Сохранить</button>${m?'':'<button class="btn ghost wide" style="margin-top:8px" name="act" value="again">Сохранить и добавить ещё</button>'}${m?`<button type="button" class="btn danger wide" style="margin-top:10px" data-act="delMarker" data-id="${m.id}">Удалить</button>`:''}</form>`)}
+const setHex=(f,h)=>f.querySelectorAll('[data-hexsync]').forEach(i=>i.value=h);
+A.pickPhoto=el=>{const f=el.closest('form');pickFromPhoto(h=>setHex(f,h))};
+A.eyedrop=async el=>{try{const r=await new EyeDropper().open();setHex(el.closest('form'),r.sRGBHex)}catch(e){}};
+A.delMarker=el=>{if(!confirm('Удалить маркер?'))return;S.markers=S.markers.filter(m=>m.id!==el.dataset.id);closeLayer();commit()};
+A.brandOwn=el=>{S.markers.forEach(m=>{if(gkey(m)===el.dataset.b)m.owned=el.dataset.v==='1'});commit()};
+A.scanChart=()=>{const st={p1:null,p2:null,cells:[]};
+ const L=openLayer(()=>head('Таблица цветов с фото')+`<p class="muted">1) Выберите фото таблицы (ровно, без наклона). 2) Нажмите в центр первой клетки (левая верхняя), затем в центр последней (правая нижняя). 3) Укажите столбцы и строки, вставьте коды по порядку и нажмите «Считать».</p><label class="btn ghost wide">📷 Фото таблицы<input type="file" accept="image/*" hidden id="scf"></label><div class="cv-wrap" style="position:relative;display:inline-block;max-width:100%"><canvas id="scc"></canvas><div id="scd"></div></div><div class="row2"><label>Столбцов<input id="scC" type="number" min="1" inputmode="numeric" value="10"></label><label>Строк<input id="scR" type="number" min="1" inputmode="numeric" value="10"></label></div><div class="row2"><label>Бренд<input id="scB" list="bl4" placeholder="Languo"><datalist id="bl4">${brands().map(b=>`<option value="${esc(b)}">`).join('')}</datalist></label><label>Набор<input id="scS" placeholder="например: 80 цветов"></label></div><label>Коды по порядку (слева направо, сверху вниз)<textarea id="scT" rows="4" placeholder="1 2 3 … или DS-189 CS-509 …"></textarea></label><button class="btn wide" id="scGo">Считать цвета</button><div id="scRes"></div>`);
+ const r=L.el,cv=r.querySelector('#scc');
+ const dots=()=>{r.querySelector('#scd').innerHTML=[st.p1,st.p2].filter(Boolean).map(p=>`<span style="position:absolute;left:${p.x/cv.width*100}%;top:${p.y/cv.height*100}%;width:14px;height:14px;margin:-7px;border-radius:50%;border:3px solid #fff;background:var(--accent);box-shadow:0 0 0 1px #000;pointer-events:none"></span>`).join('')};
+ r.querySelector('#scf').onchange=async e=>{if(e.target.files[0]){await drawBlob(e.target.files[0],cv,1400);st.p1=st.p2=null;dots()}};
+ cv.onclick=e=>{if(!cv.width)return;const b=cv.getBoundingClientRect();const p={x:(e.clientX-b.left)*cv.width/b.width,y:(e.clientY-b.top)*cv.height/b.height};if(!st.p1||st.p2){st.p1=p;st.p2=null}else st.p2=p;dots()};
+ r.querySelector('#scGo').onclick=()=>{if(!cv.width||!st.p1||!st.p2)return toast('Выберите фото и отметьте две клетки');const C=Math.max(1,+r.querySelector('#scC').value||1),R=Math.max(1,+r.querySelector('#scR').value||1);const codes=r.querySelector('#scT').value.split(/[\s,;]+/).filter(Boolean);const total=codes.length?Math.min(codes.length,C*R):C*R;st.cells=[];for(let i=0;i<total;i++){const c=i%C,rw=Math.floor(i/C);const x=st.p1.x+(C>1?(st.p2.x-st.p1.x)*c/(C-1):0),y=st.p1.y+(R>1?(st.p2.y-st.p1.y)*rw/(R-1):0);st.cells.push({code:codes[i]||String(i+1),hex:pixelHex(cv,x,y,4)})}
+  r.querySelector('#scRes').innerHTML=`<h3>Проверьте</h3><div class="mgrid">${st.cells.map(c=>`<div class="mk"><span class="sw" style="background:${c.hex}"></span><b>${esc(c.code)}</b><small>${c.hex}</small></div>`).join('')}</div><label class="chip" style="margin:12px 0"><input type="checkbox" id="scO">✓ Все есть у меня</label><button class="btn wide" id="scSave">Сохранить ${st.cells.length}</button>`;
+  r.querySelector('#scSave').onclick=()=>{const brand=r.querySelector('#scB').value.trim()||'Без бренда',set=r.querySelector('#scS').value.trim(),owned=r.querySelector('#scO').checked;st.cells.forEach(c=>{const ex=S.markers.find(x=>x.brand===brand&&(x.set||'')===set&&x.code===c.code);if(ex){ex.hex=c.hex;if(owned)ex.owned=true}else S.markers.push({id:uid(),brand,set,code:c.code,name:'',hex:c.hex,owned})});closeLayer(L);commit();toast('Добавлено: '+st.cells.length)}}};
+A.importMarkers=()=>openLayer(()=>head('Импорт маркеров')+`<form data-form="mimport"><label>Бренд<input name="brand" list="bl3" required placeholder="GuangNa"><datalist id="bl3">${brands().map(b=>`<option value="${esc(b)}">`).join('')}</datalist></label><label>Набор (необязательно)<input name="set" placeholder="например: 80 цветов"></label><label>Список: по строке — «код #цвет название»<textarea name="text" rows="9" required placeholder="611 #14141c Чёрный&#10;624 #f8d9d9 Нежно-розовый&#10;DS-189 #6b5c4a"></textarea></label><label class="chip" style="margin-bottom:12px"><input type="checkbox" name="owned">✓ Все есть у меня</label><button class="btn wide">Импортировать</button></form>`);
+function pickFromPhoto(cb){let hex=null;const L=openLayer(()=>head('Цвет с фото')+`<p class="muted">Сфотографируйте таблицу цветов или сам маркер и нажмите на нужный цвет.</p><label class="btn ghost">📷 Выбрать фото<input type="file" accept="image/*" hidden id="pkf"></label><div class="cv-wrap"><canvas id="pkc"></canvas></div><div class="pkrow"><span class="sw" id="pks"></span><b id="pkh">—</b><button class="btn" id="pkok" disabled>Использовать</button></div>`);const r=L.el;const cv=r.querySelector('#pkc');r.querySelector('#pkf').onchange=async e=>{if(e.target.files[0])await drawBlob(e.target.files[0],cv,1200)};cv.onclick=e=>{if(!cv.width)return;const b=cv.getBoundingClientRect();hex=pixelHex(cv,(e.clientX-b.left)*cv.width/b.width,(e.clientY-b.top)*cv.height/b.height);r.querySelector('#pks').style.background=hex;r.querySelector('#pkh').textContent=hex;r.querySelector('#pkok').disabled=false};r.querySelector('#pkok').onclick=()=>{cb(hex);closeLayer(L)}}
+/* статистика */
+A.sKind=el=>{ui.stats.kind=el.dataset.v;render()};
+A.sPeriod=el=>{ui.stats.period=el.dataset.v;render()};
+A.sMetric=el=>{ui.stats.metric=el.dataset.v;render()};
+A.sNav=el=>{const r=ui.stats.ref,d=+el.dataset.v;ui.stats.ref=ui.stats.period==='month'?new Date(r.getFullYear(),r.getMonth()+d,1):new Date(r.getFullYear()+d,0,1);render()};
+A.copyReport=async()=>{const t=reportText(statsData());try{if(navigator.share){await navigator.share({text:t})}else{await navigator.clipboard.writeText(t);toast('Скопировано')}}catch(e){try{await navigator.clipboard.writeText(t);toast('Скопировано')}catch(_){prompt('Скопируйте отчёт:',t)}}};
+/* настройки */
+A.theme=el=>{S.settings.theme=el.dataset.v;document.querySelector('meta[name=theme-color]').content=THEMES[el.dataset.v][1];commit()};
+A.setPin=()=>{if(S.settings.pin){const v=prompt('Новый PIN (4+ цифры). Оставьте пустым, чтобы убрать PIN:');if(v===null)return;if(!v){S.settings.pin=null;commit();return toast('PIN убран')}if(!/^\d{4,}$/.test(v))return toast('Нужно минимум 4 цифры');S.settings.pin=cyrb(v+'ugolok');commit();return toast('PIN изменён')}const v=prompt('Придумайте PIN (4+ цифры):');if(!v)return;if(!/^\d{4,}$/.test(v))return toast('Нужно минимум 4 цифры');S.settings.pin=cyrb(v+'ugolok');commit();toast('PIN установлен')};
+A.lockNow=()=>location.reload();
+A.export=async()=>{try{toast('Готовлю копию…',60000);const keys=await store.keys('img');const images={};for(const k of keys){const b=await store.get('img',k);if(b)images[k]=await blobToData(b)}const blob=new Blob([JSON.stringify({app:'ugolok',v:1,state:S,images})],{type:'application/json'});S.settings.lastBackup=today();save();const f=new File([blob],`ugolok-backup-${today()}.json`,{type:'application/json'});if(navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f]})}catch(e){}}else{const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=f.name;document.body.appendChild(a);a.click();a.remove()}render();toast('Копия готова')}catch(e){toast('Не удалось создать копию')}};
+A.loadArc=()=>{const n=loadArchive();commit();toast(n?'Добавлено: '+n:'Все наборы уже загружены')};
+A.cleanImgs=async()=>{const used=new Set();S.items.forEach(i=>{used.add(i.cover);i.quotes.forEach(q=>used.add(q.img));i.pages.forEach(p=>used.add(p.img));(i.pdfs||[]).forEach(p=>used.add(p.id))});let n=0;for(const k of await store.keys('img'))if(!used.has(k)){await dropImg(k);n++}toast('Удалено фото: '+n)};
+A.resetAll=async()=>{if(!confirm('Стереть ВСЕ данные? Это нельзя отменить.')||!confirm('Точно стереть? Лучше сначала сохранить копию.'))return;await store.clear('kv');await store.clear('img');S=DEF();urlCache.clear();render()};
+
+/* ---- формы ---- */
+FORMS.item=f=>{const d=new FormData(f),id=f.dataset.id;const it=id?getItem(id):{id:uid(),kind:f.dataset.kind,sessions:[],quotes:[],notes:[],pages:[],progress:0,added:today()};
+ const oldCover=it.cover;it.title=d.get('title').trim();it.author=d.get('author').trim();it.total=+d.get('total')||0;it.price=d.get('price')===''?null:+d.get('price');it.bought=d.get('bought')||'';it.rating=+d.get('rating')||0;it.cover=d.get('cover')||null;it.cols=d.getAll('cols');
+ const st=d.get('status');it.status=st;it.start=d.get('start')||it.start||'';it.end=d.get('end')||'';
+ if(st==='done'){it.end=it.end||today();if(it.total)it.progress=it.total}else it.end='';
+ if(st==='doing'&&!it.start)it.start=today();if(it.total)it.progress=Math.min(it.progress||0,it.total);
+ if(oldCover&&oldCover!==it.cover)dropImg(oldCover);if(!id)S.items.push(it);closeLayer();commit();toast('Сохранено')};
+FORMS.session=f=>{const d=new FormData(f);const it=getItem(f.dataset.id);const pages=+d.get('pages')||0,minutes=+d.get('minutes')||0;if(!pages&&!minutes)return toast('Укажите страницы или минуты');addSession(it,{date:d.get('date'),pages,minutes});closeLayer();commit();toast('Записано')};
+FORMS.note=f=>{const d=new FormData(f);getItem(f.dataset.id).notes.push({id:uid(),text:d.get('text').trim(),date:today()});commit()};
+FORMS.quote=f=>{const d=new FormData(f);const it=getItem(f.dataset.id);let q=f.dataset.q?it.quotes.find(x=>x.id===f.dataset.q):null;if(!q){q={id:uid(),date:today()};it.quotes.push(q)}if(q.img&&q.img!==d.get('img'))dropImg(q.img);q.text=d.get('text').trim();q.page=d.get('page').trim();q.img=d.get('img')||null;closeLayer();commit()};
+FORMS.work=f=>{const d=new FormData(f);const it=getItem(f.dataset.id);let w=f.dataset.w?it.pages.find(x=>x.id===f.dataset.w):null;const date=d.get('date')||today(),minutes=+d.get('minutes')||0;
+ if(!w){w={id:uid()};it.pages.push(w);const s=addSession(it,{date,minutes,pages:1,pageId:w.id});w.sid=s.id}else{if(w.img&&w.img!==d.get('img'))dropImg(w.img);const s=it.sessions.find(x=>x.id===w.sid);if(s){s.date=date;s.minutes=minutes}}
+ Object.assign(w,{num:d.get('num').trim(),img:d.get('img')||null,comment:d.get('comment').trim(),codes:d.get('codes').trim(),date});closeLayer();commit()};
+FORMS.col=f=>{const n=new FormData(f).get('name').trim();if(n){S.collections.push({id:uid(),name:n});commit()}};
+FORMS.marker=(f,e)=>{const d=new FormData(f);let hex=(d.get('hex')||'').trim();if(!/^#?[0-9a-f]{6}$/i.test(hex))return toast('Цвет в формате #RRGGBB');if(hex[0]!=='#')hex='#'+hex;hex=hex.toLowerCase();const id=f.dataset.id;const m=id?S.markers.find(x=>x.id===id):{id:uid()};Object.assign(m,{brand:d.get('brand').trim()||'Без бренда',code:d.get('code').trim(),name:d.get('name').trim(),set:(d.get('set')||'').trim(),hex,owned:!!d.get('owned')});if(!id)S.markers.push(m);commit();if(e&&e.submitter&&e.submitter.value==='again'){f.elements.code.value='';f.elements.name.value='';f.elements.code.focus();toast('Добавлено ✓ — следующий')}else closeLayer()};
+FORMS.mimport=f=>{const d=new FormData(f);const brand=d.get('brand').trim();const owned=!!d.get('owned');const set=(d.get('set')||'').trim();let n=0,bad=0;d.get('text').split('\n').forEach(line=>{line=line.trim();if(!line)return;const m=line.match(/#([0-9a-f]{6})\b/i);if(!m){bad++;return}const code=line.slice(0,m.index).replace(/[,;\t\s]+$/,'').trim();const name=line.slice(m.index+7).replace(/^[,;\s-]+/,'').trim();if(!code){bad++;return}const hex='#'+m[1].toLowerCase();const ex=S.markers.find(x=>x.brand===brand&&(x.set||'')===set&&x.code===code);if(ex){ex.hex=hex;if(owned)ex.owned=true;if(name)ex.name=name}else S.markers.push({id:uid(),brand,set,code,name,hex,owned});n++});closeLayer();commit();toast(`Добавлено: ${n}${bad?`, пропущено строк: ${bad}`:''}`,4000)};
+
+/* ---- события ---- */
+document.addEventListener('click',e=>{const el=e.target.closest('[data-act]');if(!el)return;const f=A[el.dataset.act];if(f&&el.tagName!=='SELECT'&&el.tagName!=='INPUT'){e.preventDefault();f(el,e)}});
+document.addEventListener('submit',e=>{const f=e.target.closest('form[data-form]');if(!f)return;e.preventDefault();FORMS[f.dataset.form](f,e)});
+document.addEventListener('change',async e=>{const t=e.target;
+ if(t.matches('input[data-photo]')&&t.files[0]){const pf=t.closest('[data-pf]');try{const id=await saveImage(t.files[0],+t.dataset.max||1600);pf.querySelector('input[type=hidden]').value=id;pf.querySelector('.pf-prev').innerHTML=`<img data-img="${id}" alt="">`;hydrate(pf)}catch(err){toast('Не удалось открыть фото')}t.value=''}
+ else if(t.matches('input[data-pdf]')&&t.files.length){const it=getItem(t.dataset.id);it.pdfs=it.pdfs||[];toast('Загружаю…',60000);for(const f of t.files){const id=uid();await store.put('img',id,f);it.pdfs.push({id,name:f.name,size:f.size,added:today()})}t.value='';commit();toast('PDF добавлен')}
+ else if(t.matches('input[data-ocr]')&&t.files[0]){const b=t.files[0];t.value='';runOcr(b,document.getElementById(t.dataset.ocr))}
+ else if(t.id==='matchFile'&&t.files[0]){ui.match.blob=t.files[0];ui.match.palette=null;ui.match.picked=[];render()}
+ else if(t.id==='mBrand'){ui.match.brand=t.value;matchResults()}
+ else if(t.id==='allDone'){A.allDone(t)}
+ else if(t.id==='importFile'&&t.files[0]){try{const j=JSON.parse(await t.files[0].text());if(j.app!=='ugolok')throw 0;if(!confirm('Заменить текущие данные данными из копии?'))return;await store.clear('img');for(const [k,v] of Object.entries(j.images||{}))await store.put('img',k,await (await fetch(v)).blob());urlCache.clear();S=Object.assign(DEF(),j.state);S.settings=Object.assign(DEF().settings,S.settings);await store.put('kv','state',JSON.parse(JSON.stringify(S)));render();toast('Данные восстановлены')}catch(err){toast('Это не файл копии «Уголка»')}t.value=''}});
+document.addEventListener('input',e=>{const t=e.target;
+ if(t.dataset.bind==='q'){ui.q=t.value;$('#grid').innerHTML=gridHTML();hydrate($('#grid'))}
+ else if(t.dataset.bind==='mq'){ui.mq=t.value;$('#mlist').innerHTML=markerListHTML()}
+ else if(t.dataset.bind==='cur'){S.settings.cur=t.value||'₽';save()}
+ else if(t.matches('[data-hexsync]')){let v=t.value.trim();if(/^#?[0-9a-f]{6}$/i.test(v)){if(v[0]!=='#')v='#'+v;t.closest('form').querySelectorAll('[data-hexsync]').forEach(i=>{if(i!==t)i.value=v.toLowerCase()})}}});
+setInterval(()=>{if(S.timer)document.querySelectorAll('[data-timer]').forEach(e=>e.textContent=clock(Date.now()-S.timer.start))},1000);
+
+/* ================= запуск ================= */
+function lockScreen(){return new Promise(res=>{const el=document.createElement('div');el.id='lock';el.innerHTML='<div class="lockbox"><div style="font-size:42px">🔒</div><h2>Введите PIN</h2><input type="password" inputmode="numeric" id="lp" autocomplete="off"><button class="btn" id="lb">Открыть</button><p class="muted" id="lm"></p></div>';document.body.appendChild(el);const go=()=>{if(cyrb($('#lp').value+'ugolok')===S.settings.pin){el.remove();res()}else{$('#lm').textContent='Неверный PIN';$('#lp').value=''}};$('#lb').onclick=go;$('#lp').onkeydown=e=>{if(e.key==='Enter')go()}})}
+(async function init(){
+ try{idb=await openDB()}catch(e){idb=null;toast('Хранилище недоступно: данные не сохранятся! Откройте в Safari без «Частного доступа».',8000)}
+ try{const sv=await store.get('kv','state');if(sv){S=Object.assign(DEF(),sv);S.settings=Object.assign(DEF().settings,sv.settings)}}catch(e){}
+ document.documentElement.dataset.theme=S.settings.theme;
+ const mt=document.querySelector('meta[name=theme-color]');if(THEMES[S.settings.theme])mt.content=THEMES[S.settings.theme][1];
+ if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{});
+ if(!S.settings.archiveV){loadArchive();S.settings.archiveV=1;save()}
+ if(S.settings.pin)await lockScreen();
+ if('serviceWorker' in navigator&&/^https?:/.test(location.protocol))navigator.serviceWorker.register('sw.js').catch(()=>{});
+ render();
+ if(location.protocol==='file:')setTimeout(()=>toast('Файл открыт напрямую: на iPhone данные могут не сохраниться. Откройте приложение по ссылке (см. «Ещё»).',9000),800);
+ else if(/iPhone|iPad|iPod/.test(navigator.userAgent)&&!navigator.standalone&&!S.settings.hintShown){S.settings.hintShown=1;save();setTimeout(()=>toast('Совет: «Поделиться» → «На экран Домой» — приложение будет открываться с иконки.',8000),1200)}
+ if(!S.settings.lastBackup&&S.items.length>=3)setTimeout(()=>toast('Не забудьте сохранить резервную копию: Ещё → Резервная копия',5000),2500);
+})();
+</script>
+</body>
+</html>
